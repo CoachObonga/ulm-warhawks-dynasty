@@ -1,0 +1,2195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ULM Warhawks Dynasty | Barack Obonga Era 2025–2038</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow+Condensed:wght@400;600;700;900&family=Barlow:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --gold: #C8972B;
+    --gold-light: #E8B84B;
+    --gold-dark: #9A7020;
+    --maroon: #6B1E3C;
+    --maroon-dark: #4A1228;
+    --dark: #0A0A0C;
+    --dark-2: #111115;
+    --dark-3: #18181E;
+    --dark-4: #222228;
+    --dark-5: #2C2C34;
+    --text: #F0EEE8;
+    --text-dim: #A8A49C;
+    --text-muted: #666060;
+    --border: rgba(200,151,43,0.15);
+    --border-bright: rgba(200,151,43,0.4);
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: var(--dark);
+    color: var(--text);
+    font-family: 'Barlow', sans-serif;
+    font-size: 15px;
+    line-height: 1.6;
+    min-height: 100vh;
+  }
+
+  /* ── HEADER ── */
+  header {
+    background: var(--dark-2);
+    border-bottom: 1px solid var(--border);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+  }
+
+  .header-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 32px;
+    height: 72px;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .logo-block {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+
+  .logo-emblem {
+    width: 52px;
+    height: 52px;
+    background: linear-gradient(135deg, var(--gold) 0%, var(--gold-dark) 100%);
+    clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 22px;
+    color: var(--dark);
+    flex-shrink: 0;
+  }
+
+  .logo-text {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .logo-main {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 28px;
+    letter-spacing: 3px;
+    color: var(--gold);
+    line-height: 1;
+  }
+
+  .logo-sub {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 11px;
+    letter-spacing: 4px;
+    color: var(--text-dim);
+    text-transform: uppercase;
+  }
+
+  .header-badge {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: linear-gradient(135deg, var(--maroon-dark), var(--maroon));
+    border: 1px solid var(--gold-dark);
+    border-radius: 4px;
+    padding: 8px 16px;
+  }
+
+  .header-badge .trophy { font-size: 20px; }
+
+  .header-badge-text {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 12px;
+    letter-spacing: 2px;
+    color: var(--gold-light);
+    text-transform: uppercase;
+    line-height: 1.3;
+  }
+
+  /* ── NAV ── */
+  nav {
+    display: flex;
+    gap: 0;
+    padding: 0 24px;
+    overflow-x: auto;
+  }
+
+  nav::-webkit-scrollbar { height: 2px; background: var(--dark-3); }
+  nav::-webkit-scrollbar-thumb { background: var(--gold-dark); }
+
+  .nav-btn {
+    background: none;
+    border: none;
+    padding: 14px 20px;
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--text-dim);
+    cursor: pointer;
+    border-bottom: 3px solid transparent;
+    white-space: nowrap;
+    transition: all 0.2s;
+  }
+
+  .nav-btn:hover { color: var(--text); border-bottom-color: var(--gold-dark); }
+  .nav-btn.active { color: var(--gold); border-bottom-color: var(--gold); }
+
+  /* ── PAGES ── */
+  .page { display: none; padding: 40px 32px; max-width: 1400px; margin: 0 auto; }
+  .page.active { display: block; }
+
+  /* ── SECTION HEADERS ── */
+  .section-header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 32px;
+  }
+
+  .section-title {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 42px;
+    letter-spacing: 3px;
+    color: var(--text);
+    line-height: 1;
+  }
+
+  .section-title span { color: var(--gold); }
+
+  .section-line {
+    flex: 1;
+    height: 1px;
+    background: linear-gradient(to right, var(--gold-dark), transparent);
+  }
+
+  /* ── CARDS ── */
+  .card {
+    background: var(--dark-3);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 24px;
+  }
+
+  .card-header {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 12px;
+  }
+
+  /* ── GRID LAYOUTS ── */
+  .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+  .grid-3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 20px; }
+  .grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+  .grid-5 { display: grid; grid-template-columns: repeat(5, 1fr); gap: 16px; }
+
+  /* ── STAT BLOCKS ── */
+  .stat-block {
+    background: var(--dark-3);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 20px;
+    text-align: center;
+  }
+
+  .stat-num {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 52px;
+    color: var(--gold);
+    line-height: 1;
+  }
+
+  .stat-label {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 11px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--text-dim);
+    margin-top: 4px;
+  }
+
+  /* ── TABLES ── */
+  .data-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+  }
+
+  .data-table th {
+    background: var(--dark-4);
+    padding: 10px 14px;
+    text-align: left;
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--gold);
+    border-bottom: 1px solid var(--border-bright);
+  }
+
+  .data-table td {
+    padding: 10px 14px;
+    border-bottom: 1px solid var(--border);
+    color: var(--text-dim);
+    vertical-align: middle;
+  }
+
+  .data-table tr:hover td { background: var(--dark-4); color: var(--text); }
+  .data-table td.highlight { color: var(--text); font-weight: 600; }
+  .data-table td.gold { color: var(--gold); font-weight: 700; }
+
+  .table-wrap {
+    background: var(--dark-3);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    overflow: hidden;
+  }
+
+  /* ── BADGES ── */
+  .badge {
+    display: inline-block;
+    padding: 3px 10px;
+    border-radius: 3px;
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+  }
+
+  .badge-gold { background: rgba(200,151,43,0.15); color: var(--gold); border: 1px solid rgba(200,151,43,0.3); }
+  .badge-maroon { background: rgba(107,30,60,0.3); color: #E88; border: 1px solid rgba(107,30,60,0.5); }
+  .badge-green { background: rgba(40,180,100,0.12); color: #5EC98A; border: 1px solid rgba(40,180,100,0.25); }
+  .badge-red { background: rgba(220,60,60,0.12); color: #E87070; border: 1px solid rgba(220,60,60,0.25); }
+  .badge-blue { background: rgba(60,130,220,0.12); color: #70A8E8; border: 1px solid rgba(60,130,220,0.25); }
+  .badge-champ { background: linear-gradient(135deg, rgba(200,151,43,0.25), rgba(200,151,43,0.1)); color: var(--gold-light); border: 1px solid var(--gold-dark); }
+
+  /* ══════════════════════════════════════════
+     HOME PAGE
+  ══════════════════════════════════════════ */
+
+  .hero {
+    position: relative;
+    background: linear-gradient(135deg, var(--dark-2) 0%, var(--maroon-dark) 50%, var(--dark-2) 100%);
+    border: 1px solid var(--border-bright);
+    border-radius: 12px;
+    padding: 56px 48px;
+    margin-bottom: 40px;
+    overflow: hidden;
+  }
+
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    right: -10%;
+    width: 600px;
+    height: 600px;
+    background: radial-gradient(circle, rgba(200,151,43,0.06) 0%, transparent 70%);
+    pointer-events: none;
+  }
+
+  .hero-eyebrow {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 12px;
+  }
+
+  .hero-title {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 80px;
+    letter-spacing: 4px;
+    line-height: 0.9;
+    color: var(--text);
+    margin-bottom: 20px;
+  }
+
+  .hero-title .gold { color: var(--gold); }
+
+  .hero-sub {
+    font-size: 17px;
+    color: var(--text-dim);
+    max-width: 600px;
+    line-height: 1.7;
+    margin-bottom: 32px;
+  }
+
+  .hero-stats {
+    display: flex;
+    gap: 40px;
+  }
+
+  .hero-stat-item {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .hero-stat-num {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 40px;
+    color: var(--gold);
+    line-height: 1;
+  }
+
+  .hero-stat-label {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--text-muted);
+  }
+
+  .hero-badge-row {
+    position: absolute;
+    top: 32px;
+    right: 32px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    align-items: flex-end;
+  }
+
+  .timeline-strip {
+    display: grid;
+    grid-template-columns: repeat(14, 1fr);
+    gap: 4px;
+    margin-bottom: 32px;
+  }
+
+  .timeline-year {
+    background: var(--dark-3);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 10px 6px;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.2s;
+    position: relative;
+  }
+
+  .timeline-year:hover { border-color: var(--gold-dark); background: var(--dark-4); }
+
+  .timeline-year.champ {
+    border-color: var(--gold);
+    background: linear-gradient(135deg, rgba(200,151,43,0.15), var(--dark-3));
+  }
+
+  .timeline-year.cfp { border-color: rgba(200,151,43,0.5); }
+
+  .ty-year {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 16px;
+    color: var(--gold);
+  }
+
+  .ty-record {
+    font-size: 11px;
+    color: var(--text-dim);
+    margin-top: 2px;
+  }
+
+  .ty-icon {
+    font-size: 14px;
+    margin-top: 3px;
+  }
+
+  .quick-facts {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin-bottom: 32px;
+  }
+
+  .fact-card {
+    background: var(--dark-3);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 20px 24px;
+  }
+
+  .fact-card-title {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 16px;
+  }
+
+  .fact-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 7px 0;
+    border-bottom: 1px solid var(--border);
+    font-size: 14px;
+  }
+
+  .fact-row:last-child { border-bottom: none; }
+  .fact-key { color: var(--text-dim); }
+  .fact-val { color: var(--text); font-weight: 600; }
+
+  .story-quote {
+    background: linear-gradient(135deg, var(--dark-3), var(--dark-4));
+    border-left: 3px solid var(--gold);
+    border-radius: 0 8px 8px 0;
+    padding: 24px 28px;
+    margin-bottom: 20px;
+    font-style: italic;
+    font-size: 16px;
+    color: var(--text-dim);
+    line-height: 1.7;
+  }
+
+  .story-quote .attribution {
+    font-style: normal;
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-top: 12px;
+  }
+
+  /* ══════════════════════════════════════════
+     SEASONS PAGE
+  ══════════════════════════════════════════ */
+
+  .season-card {
+    background: var(--dark-3);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 20px 24px;
+    display: grid;
+    grid-template-columns: 80px 1fr auto;
+    gap: 24px;
+    align-items: center;
+    cursor: pointer;
+    transition: all 0.2s;
+    margin-bottom: 8px;
+  }
+
+  .season-card:hover { border-color: var(--gold-dark); background: var(--dark-4); }
+
+  .season-card.champ { border-color: rgba(200,151,43,0.5); }
+
+  .sc-year {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 36px;
+    color: var(--gold);
+    line-height: 1;
+  }
+
+  .sc-conf {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 10px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--text-muted);
+  }
+
+  .sc-record {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 28px;
+    color: var(--text);
+    line-height: 1;
+  }
+
+  .sc-bowl {
+    font-size: 13px;
+    color: var(--text-dim);
+    margin-top: 4px;
+  }
+
+  .sc-notable {
+    font-size: 13px;
+    color: var(--text-muted);
+    margin-top: 2px;
+  }
+
+  .sc-right {
+    text-align: right;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    align-items: flex-end;
+  }
+
+  /* ══════════════════════════════════════════
+     PLAYERS PAGE
+  ══════════════════════════════════════════ */
+
+  .player-filters {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 24px;
+    flex-wrap: wrap;
+  }
+
+  .filter-btn {
+    background: var(--dark-3);
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    padding: 6px 16px;
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--text-dim);
+    cursor: pointer;
+    transition: all 0.2s;
+  }
+
+  .filter-btn:hover, .filter-btn.active {
+    background: rgba(200,151,43,0.1);
+    border-color: var(--gold-dark);
+    color: var(--gold);
+  }
+
+  .player-card {
+    background: var(--dark-3);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 20px;
+    transition: all 0.2s;
+  }
+
+  .player-card:hover { border-color: var(--gold-dark); }
+
+  .pc-name {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: 2px;
+  }
+
+  .pc-pos-years {
+    font-size: 12px;
+    color: var(--text-muted);
+    margin-bottom: 12px;
+  }
+
+  .pc-stat {
+    font-size: 13px;
+    color: var(--text-dim);
+    margin-bottom: 4px;
+  }
+
+  .pc-awards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+    margin-top: 10px;
+  }
+
+  /* ══════════════════════════════════════════
+     AWARDS PAGE
+  ══════════════════════════════════════════ */
+
+  .award-card {
+    background: var(--dark-3);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 20px 24px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 8px;
+    transition: all 0.2s;
+  }
+
+  .award-card:hover { border-color: var(--gold-dark); background: var(--dark-4); }
+
+  .award-icon {
+    width: 48px;
+    height: 48px;
+    background: linear-gradient(135deg, var(--gold-dark), var(--maroon-dark));
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    flex-shrink: 0;
+  }
+
+  .award-name {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--gold);
+  }
+
+  .award-player { font-size: 14px; color: var(--text); margin-top: 2px; }
+  .award-year { font-size: 12px; color: var(--text-muted); }
+
+  .award-notes {
+    margin-left: auto;
+    font-size: 12px;
+    color: var(--text-muted);
+    text-align: right;
+    max-width: 200px;
+  }
+
+  /* ══════════════════════════════════════════
+     HALL OF FAME
+  ══════════════════════════════════════════ */
+
+  .hof-card {
+    background: var(--dark-3);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 24px;
+    position: relative;
+    overflow: hidden;
+    transition: all 0.25s;
+  }
+
+  .hof-card:hover {
+    border-color: var(--gold);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 32px rgba(200,151,43,0.1);
+  }
+
+  .hof-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, var(--gold), var(--gold-dark));
+  }
+
+  .hof-tier {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 10px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 8px;
+  }
+
+  .hof-name {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 28px;
+    color: var(--text);
+    line-height: 1;
+    margin-bottom: 4px;
+  }
+
+  .hof-pos-years {
+    font-size: 13px;
+    color: var(--text-muted);
+    margin-bottom: 12px;
+  }
+
+  .hof-bio {
+    font-size: 13px;
+    color: var(--text-dim);
+    line-height: 1.6;
+    margin-bottom: 12px;
+  }
+
+  /* ══════════════════════════════════════════
+     COACHING STAFF PAGE
+  ══════════════════════════════════════════ */
+
+  .coach-header {
+    background: linear-gradient(135deg, var(--dark-3), var(--maroon-dark));
+    border: 1px solid var(--border-bright);
+    border-radius: 12px;
+    padding: 32px 40px;
+    margin-bottom: 32px;
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 32px;
+    align-items: center;
+  }
+
+  .coach-name {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 56px;
+    color: var(--text);
+    line-height: 1;
+    letter-spacing: 2px;
+  }
+
+  .coach-title {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 14px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 12px;
+  }
+
+  .coach-bio-text {
+    font-size: 15px;
+    color: var(--text-dim);
+    line-height: 1.7;
+  }
+
+  .contract-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+    border-bottom: 1px solid var(--border);
+    font-size: 14px;
+  }
+
+  .contract-row:last-child { border-bottom: none; }
+
+  .staff-member {
+    background: var(--dark-3);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 14px 18px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 6px;
+    font-size: 14px;
+  }
+
+  .sm-name { color: var(--text); font-weight: 600; }
+  .sm-role { color: var(--text-dim); }
+  .sm-salary { color: var(--gold); font-family: 'Barlow Condensed', sans-serif; font-size: 13px; }
+
+  /* ══════════════════════════════════════════
+     STATS DATABASE
+  ══════════════════════════════════════════ */
+
+  .stats-tabs {
+    display: flex;
+    gap: 4px;
+    margin-bottom: 24px;
+    background: var(--dark-3);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 4px;
+    width: fit-content;
+  }
+
+  .stats-tab {
+    background: none;
+    border: none;
+    padding: 8px 20px;
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--text-dim);
+    cursor: pointer;
+    border-radius: 4px;
+    transition: all 0.2s;
+  }
+
+  .stats-tab.active {
+    background: var(--dark-5);
+    color: var(--gold);
+  }
+
+  .stats-panel { display: none; }
+  .stats-panel.active { display: block; }
+
+  /* ══════════════════════════════════════════
+     NFL DRAFT
+  ══════════════════════════════════════════ */
+
+  .draft-pick {
+    display: grid;
+    grid-template-columns: 60px 1fr auto;
+    gap: 16px;
+    align-items: center;
+    padding: 12px 16px;
+    border-bottom: 1px solid var(--border);
+    font-size: 14px;
+    transition: background 0.15s;
+  }
+
+  .draft-pick:hover { background: var(--dark-4); }
+
+  .dp-round {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 22px;
+    color: var(--gold);
+    text-align: center;
+  }
+
+  .dp-sub { font-size: 10px; color: var(--text-muted); font-family: 'Barlow Condensed', sans-serif; letter-spacing: 1px; }
+
+  /* ══════════════════════════════════════════
+     CONFERENCE HISTORY
+  ══════════════════════════════════════════ */
+
+  .conf-era {
+    background: var(--dark-3);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    overflow: hidden;
+    margin-bottom: 24px;
+  }
+
+  .conf-era-header {
+    background: var(--dark-4);
+    padding: 16px 24px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .conf-era-name {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 28px;
+    letter-spacing: 2px;
+    color: var(--gold);
+  }
+
+  .conf-era-years {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 13px;
+    letter-spacing: 2px;
+    color: var(--text-muted);
+    text-transform: uppercase;
+  }
+
+  .conf-era-body { padding: 20px 24px; }
+
+  /* ══════════════════════════════════════════
+     NATIONAL CONTEXT
+  ══════════════════════════════════════════ */
+
+  .natl-timeline {
+    position: relative;
+    padding-left: 32px;
+  }
+
+  .natl-timeline::before {
+    content: '';
+    position: absolute;
+    left: 10px;
+    top: 0;
+    bottom: 0;
+    width: 2px;
+    background: linear-gradient(to bottom, var(--gold), transparent);
+  }
+
+  .natl-event {
+    position: relative;
+    margin-bottom: 28px;
+  }
+
+  .natl-event::before {
+    content: '';
+    position: absolute;
+    left: -26px;
+    top: 6px;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: var(--gold-dark);
+    border: 2px solid var(--gold);
+  }
+
+  .natl-event.major::before {
+    background: var(--gold);
+    width: 14px;
+    height: 14px;
+    left: -28px;
+    top: 4px;
+  }
+
+  .natl-year {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 20px;
+    color: var(--gold);
+    margin-bottom: 4px;
+  }
+
+  .natl-title { font-weight: 600; color: var(--text); font-size: 15px; margin-bottom: 4px; }
+  .natl-desc { color: var(--text-dim); font-size: 14px; line-height: 1.6; }
+
+  /* ══════════════════════════════════════════
+     RECRUITING PAGE
+  ══════════════════════════════════════════ */
+
+  .recruit-card {
+    background: var(--dark-3);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 14px 18px;
+    display: grid;
+    grid-template-columns: 40px 1fr auto;
+    gap: 16px;
+    align-items: center;
+    margin-bottom: 6px;
+    font-size: 14px;
+    transition: all 0.15s;
+  }
+
+  .recruit-card:hover { border-color: var(--gold-dark); }
+
+  .star-5 { color: #FFD700; }
+  .star-4 { color: var(--gold); }
+  .star-3 { color: var(--text-dim); }
+
+  .stars { font-size: 13px; letter-spacing: -2px; }
+
+  .rc-name { color: var(--text); font-weight: 600; }
+  .rc-pos { color: var(--text-muted); font-size: 12px; }
+  .rc-notes { color: var(--text-dim); font-size: 12px; text-align: right; }
+
+  /* ══════════════════════════════════════════
+     UTILITIES
+  ══════════════════════════════════════════ */
+
+  .mb-8 { margin-bottom: 8px; }
+  .mb-16 { margin-bottom: 16px; }
+  .mb-24 { margin-bottom: 24px; }
+  .mb-32 { margin-bottom: 32px; }
+  .mb-40 { margin-bottom: 40px; }
+
+  .text-gold { color: var(--gold); }
+  .text-dim { color: var(--text-dim); }
+  .text-muted { color: var(--text-muted); }
+  .font-condensed { font-family: 'Barlow Condensed', sans-serif; }
+  .font-bebas { font-family: 'Bebas Neue', sans-serif; }
+
+  .divider {
+    height: 1px;
+    background: linear-gradient(to right, transparent, var(--gold-dark), transparent);
+    margin: 32px 0;
+  }
+
+  .subsection-title {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 16px;
+  }
+
+  .note-box {
+    background: rgba(200,151,43,0.06);
+    border: 1px solid rgba(200,151,43,0.2);
+    border-radius: 6px;
+    padding: 14px 18px;
+    font-size: 13px;
+    color: var(--text-dim);
+    margin-bottom: 20px;
+  }
+
+  .w-record { color: #5EC98A; font-weight: 700; }
+  .l-record { color: #E87070; font-weight: 700; }
+</style>
+</head>
+<body>
+
+<!-- ══════════ HEADER ══════════ -->
+<header>
+  <div class="header-top">
+    <div class="logo-block">
+      <div class="logo-emblem">ULM</div>
+      <div class="logo-text">
+        <div class="logo-main">WARHAWKS DYNASTY</div>
+        <div class="logo-sub">Head Coach Barack Obonga · 2025–Present</div>
+      </div>
+    </div>
+    <div class="header-badge">
+      <div class="trophy">🏆</div>
+      <div class="header-badge-text">
+        2037 National<br>Champions
+      </div>
+    </div>
+  </div>
+  <nav>
+    <button class="nav-btn active" onclick="showPage('home')">Home</button>
+    <button class="nav-btn" onclick="showPage('seasons')">Seasons</button>
+    <button class="nav-btn" onclick="showPage('players')">Rosters & Players</button>
+    <button class="nav-btn" onclick="showPage('stats')">Stats Database</button>
+    <button class="nav-btn" onclick="showPage('awards')">Awards & Honors</button>
+    <button class="nav-btn" onclick="showPage('hof')">Hall of Fame</button>
+    <button class="nav-btn" onclick="showPage('recruiting')">Recruiting</button>
+    <button class="nav-btn" onclick="showPage('coaching')">Coaching Staff</button>
+    <button class="nav-btn" onclick="showPage('conference')">Conference History</button>
+    <button class="nav-btn" onclick="showPage('national')">National Context</button>
+  </nav>
+</header>
+
+<!-- ══════════════════════════════════════
+     HOME PAGE
+══════════════════════════════════════ -->
+<div class="page active" id="page-home">
+
+  <div class="hero">
+    <div class="hero-eyebrow">UL Monroe Warhawks · Obonga Era · CFB 26 Dynasty</div>
+    <div class="hero-title">3-9<br><span class="gold">to National<br>Champions</span></div>
+    <div class="hero-sub">The greatest turnaround in modern college football. From a 3-9 collapse in 2026 to a national championship in 2037, Barack Obonga built UL Monroe into a Power 4 dynasty one recruiting class at a time.</div>
+    <div class="hero-stats">
+      <div class="hero-stat-item">
+        <div class="hero-stat-num">131-67</div>
+        <div class="hero-stat-label">Obonga Era Record</div>
+      </div>
+      <div class="hero-stat-item">
+        <div class="hero-stat-num">14</div>
+        <div class="hero-stat-label">Seasons</div>
+      </div>
+      <div class="hero-stat-item">
+        <div class="hero-stat-num">6</div>
+        <div class="hero-stat-label">Conf. Championships</div>
+      </div>
+      <div class="hero-stat-item">
+        <div class="hero-stat-num">4</div>
+        <div class="hero-stat-label">CFP Appearances</div>
+      </div>
+      <div class="hero-stat-item">
+        <div class="hero-stat-num">1</div>
+        <div class="hero-stat-label">National Title</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Season Timeline Strip -->
+  <div class="subsection-title">Season-by-Season Timeline</div>
+  <div class="timeline-strip mb-16">
+    <div class="timeline-year" onclick="showPage('seasons')"><div class="ty-year">2025</div><div class="ty-record">6-7</div><div class="ty-icon">🏈</div></div>
+    <div class="timeline-year" onclick="showPage('seasons')"><div class="ty-year">2026</div><div class="ty-record">3-9</div><div class="ty-icon">📉</div></div>
+    <div class="timeline-year" onclick="showPage('seasons')"><div class="ty-year">2027</div><div class="ty-record">4-8</div><div class="ty-icon">📉</div></div>
+    <div class="timeline-year" onclick="showPage('seasons')"><div class="ty-year">2028</div><div class="ty-record">5-7</div><div class="ty-icon">📈</div></div>
+    <div class="timeline-year" onclick="showPage('seasons')"><div class="ty-year">2029</div><div class="ty-record">7-6</div><div class="ty-icon">📈</div></div>
+    <div class="timeline-year" onclick="showPage('seasons')"><div class="ty-year">2030</div><div class="ty-record">8-5</div><div class="ty-icon">🏈</div></div>
+    <div class="timeline-year champ" onclick="showPage('seasons')"><div class="ty-year">2031</div><div class="ty-record">12-2</div><div class="ty-icon">🏆</div></div>
+    <div class="timeline-year champ cfp" onclick="showPage('seasons')"><div class="ty-year">2032</div><div class="ty-record">11-3</div><div class="ty-icon">🏆⚡</div></div>
+    <div class="timeline-year champ" onclick="showPage('seasons')"><div class="ty-year">2033</div><div class="ty-record">12-2</div><div class="ty-icon">🏆</div></div>
+    <div class="timeline-year champ cfp" onclick="showPage('seasons')"><div class="ty-year">2034</div><div class="ty-record">14-2</div><div class="ty-icon">🏆⚡</div></div>
+    <div class="timeline-year" onclick="showPage('seasons')"><div class="ty-year">2035</div><div class="ty-record">11-3</div><div class="ty-icon">📈</div></div>
+    <div class="timeline-year champ cfp" onclick="showPage('seasons')"><div class="ty-year">2036</div><div class="ty-record">15-2</div><div class="ty-icon">🏆⚡</div></div>
+    <div class="timeline-year champ cfp" onclick="showPage('seasons')"><div class="ty-year">2037</div><div class="ty-record">14-2</div><div class="ty-icon">🏆⚡</div></div>
+    <div class="timeline-year" onclick="showPage('seasons')"><div class="ty-year">2038</div><div class="ty-record">9-5</div><div class="ty-icon">📈</div></div>
+  </div>
+  <!-- Timeline Key -->
+  <div style="display:flex;gap:20px;align-items:center;margin-bottom:32px;padding:10px 16px;background:var(--dark-3);border:1px solid var(--border);border-radius:6px;flex-wrap:wrap;">
+    <span style="font-family:'Barlow Condensed',sans-serif;font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--text-muted);">Key:</span>
+    <span style="display:flex;align-items:center;gap:6px;font-size:12px;color:var(--text-dim);"><span style="display:inline-block;width:12px;height:12px;border-radius:2px;border:1px solid var(--gold);background:rgba(200,151,43,0.15);"></span> Gold border = Conf. Champion</span>
+    <span style="font-size:12px;color:var(--text-dim);">🏆 = Conference Championship won</span>
+    <span style="font-size:12px;color:var(--text-dim);">⚡ = CFP Appearance</span>
+    <span style="font-size:12px;color:var(--text-dim);">📉 = Below .500</span>
+    <span style="font-size:12px;color:var(--text-dim);">📈 = Bowl eligible / improving</span>
+    <span style="font-size:12px;color:var(--text-dim);">🏈 = Regular season</span>
+  </div>
+
+  <!-- Quick Facts + Program Highlights -->
+  <div class="quick-facts">
+    <div class="fact-card">
+      <div class="fact-card-title">Program Vitals</div>
+      <div class="fact-row"><span class="fact-key">Head Coach</span><span class="fact-val">Barack Obonga</span></div>
+      <div class="fact-row"><span class="fact-key">Home Stadium</span><span class="fact-val">Malone Stadium, Monroe LA</span></div>
+      <div class="fact-row"><span class="fact-key">Conference (2025–33)</span><span class="fact-val">Sun Belt</span></div>
+      <div class="fact-row"><span class="fact-key">Conference (2034–)</span><span class="fact-val">Big 12</span></div>
+      <div class="fact-row"><span class="fact-key">Overall Record</span><span class="fact-val">131-67</span></div>
+      <div class="fact-row"><span class="fact-key">Bowl Record</span><span class="fact-val">4-3 (non-CFP)</span></div>
+      <div class="fact-row"><span class="fact-key">CFP Record</span><span class="fact-val">7-4</span></div>
+      <div class="fact-row"><span class="fact-key">Natl. Championships</span><span class="fact-val text-gold">1 (2037)</span></div>
+    </div>
+
+    <div class="fact-card">
+      <div class="fact-card-title">Dynasty Achievements</div>
+      <div class="fact-row"><span class="fact-key">Conference Championships</span><span class="fact-val">6 (2 SBC, 4 Big 12)</span></div>
+      <div class="fact-row"><span class="fact-key">CFP Appearances</span><span class="fact-val">4 (2032, 2034, 2036, 2037)</span></div>
+      <div class="fact-row"><span class="fact-key">Heisman Winners</span><span class="fact-val">4 (Abreu, Laird ×2, Portilla)</span></div>
+      <div class="fact-row"><span class="fact-key">NFL Draft Picks</span><span class="fact-val">25 (Obonga Era)</span></div>
+      <div class="fact-row"><span class="fact-key">CCG Appearances</span><span class="fact-val">7 (5-2)</span></div>
+      <div class="fact-row"><span class="fact-key">First Bowl Win</span><span class="fact-val">2030 Boca Raton (52-50 FIU)</span></div>
+      <div class="fact-row"><span class="fact-key">First CFP</span><span class="fact-val">2032 (L 28-35 vs Michigan St)</span></div>
+    </div>
+  </div>
+
+  <!-- Key Firsts -->
+  <div class="subsection-title">Program Firsts Under Obonga</div>
+  <div class="grid-3">
+    <div class="card">
+      <div class="card-header">First Bowl Win</div>
+      <div style="font-size:15px;color:var(--text);">2030 Boca Raton Bowl</div>
+      <div class="text-dim" style="font-size:13px;margin-top:4px;">W 52-50 FIU in a thrilling bowl</div>
+    </div>
+    <div class="card">
+      <div class="card-header">First Heisman</div>
+      <div style="font-size:15px;color:var(--text);">Barry Abreu — 2032</div>
+      <div class="text-dim" style="font-size:13px;margin-top:4px;">Also Maxwell, Walter Camp, Doak Walker</div>
+    </div>
+    <div class="card">
+      <div class="card-header">First 1st-Round Pick</div>
+      <div style="font-size:15px;color:var(--text);">Niles Mondeaux — 2033</div>
+      <div class="text-dim" style="font-size:13px;margin-top:4px;">97 OVR RT · 0 sacks allowed in 2033</div>
+    </div>
+    <div class="card">
+      <div class="card-header">First CFP</div>
+      <div style="font-size:15px;color:var(--text);">2032 Season</div>
+      <div class="text-dim" style="font-size:13px;margin-top:4px;">L 28-35 vs #5 Michigan State (R1)</div>
+    </div>
+    <div class="card">
+      <div class="card-header">First Big 12 Title</div>
+      <div style="font-size:15px;color:var(--text);">2034 Season</div>
+      <div class="text-dim" style="font-size:13px;margin-top:4px;">W 28-21 Colorado in CCG</div>
+    </div>
+    <div class="card">
+      <div class="card-header">National Championship</div>
+      <div style="font-size:15px;color:var(--text);">2037 Season</div>
+      <div class="text-dim" style="font-size:13px;margin-top:4px;">W 17-15 vs #2 USC · Walk-off FG</div>
+    </div>
+  </div>
+
+</div>
+
+<!-- ══════════════════════════════════════
+     SEASONS PAGE
+══════════════════════════════════════ -->
+<div class="page" id="page-seasons">
+
+  <div class="section-header">
+    <div class="section-title">Season <span>History</span></div>
+    <div class="section-line"></div>
+    <span class="badge badge-gold">14 Seasons · 131-67</span>
+  </div>
+
+  <div class="note-box">Click any season card to view details. 🏆 = Conference Champion · ⚡ = CFP Appearance · 🌟 = Heisman Winner</div>
+
+  <!-- Sun Belt Era -->
+  <div class="subsection-title">Sun Belt Era (2025–2033)</div>
+
+  <div class="season-card" onclick="">
+    <div><div class="sc-year">2025</div><div class="sc-conf">Sun Belt</div></div>
+    <div>
+      <div class="sc-record">6-7</div>
+      <div class="sc-bowl">Boca Raton Bowl — <span class="l-record">L 32-34 (3OT)</span> vs Liberty</div>
+      <div class="sc-notable">First bowl under Obonga · 3OT heartbreaker · Obonga's first win Oct 13</div>
+    </div>
+    <div class="sc-right"><span class="badge badge-blue">Year 1</span></div>
+  </div>
+
+  <div class="season-card" onclick="">
+    <div><div class="sc-year">2026</div><div class="sc-conf">Sun Belt</div></div>
+    <div>
+      <div class="sc-record">3-9</div>
+      <div class="sc-bowl">No Bowl</div>
+      <div class="sc-notable">Program low · Both coordinators replaced · The year that built everything after</div>
+    </div>
+    <div class="sc-right"><span class="badge badge-red">Rebuild</span></div>
+  </div>
+
+  <div class="season-card" onclick="">
+    <div><div class="sc-year">2027</div><div class="sc-conf">Sun Belt</div></div>
+    <div>
+      <div class="sc-record">4-8</div>
+      <div class="sc-bowl">No Bowl</div>
+      <div class="sc-notable">🌟 Jaydon Wright — Doak Walker Award · First major national award in program history</div>
+    </div>
+    <div class="sc-right"><span class="badge badge-gold">First Award</span></div>
+  </div>
+
+  <div class="season-card" onclick="">
+    <div><div class="sc-year">2028</div><div class="sc-conf">Sun Belt</div></div>
+    <div>
+      <div class="sc-record">5-7</div>
+      <div class="sc-bowl">No Bowl</div>
+      <div class="sc-notable">Van Buren era begins · Wright injury Wk4 · Joey Latimer joins</div>
+    </div>
+    <div class="sc-right"><span class="badge badge-blue">Transition</span></div>
+  </div>
+
+  <div class="season-card" onclick="">
+    <div><div class="sc-year">2029</div><div class="sc-conf">Sun Belt</div></div>
+    <div>
+      <div class="sc-record">7-6</div>
+      <div class="sc-bowl">Boca Raton Bowl — <span class="l-record">L 17-52</span> vs Sam Houston</div>
+      <div class="sc-notable">Moats 1st Team All-American · Broke 9-game La Tech losing streak</div>
+    </div>
+    <div class="sc-right"><span class="badge badge-green">Bowl</span></div>
+  </div>
+
+  <div class="season-card champ" onclick="">
+    <div><div class="sc-year">2030</div><div class="sc-conf">Sun Belt</div></div>
+    <div>
+      <div class="sc-record">8-5</div>
+      <div class="sc-bowl">Boca Raton Bowl — <span class="w-record">W 52-50</span> vs FIU</div>
+      <div class="sc-notable">🏆 FIRST BOWL WIN · 🌟 Jackson Doak Walker · Heisman Finalist (3rd)</div>
+    </div>
+    <div class="sc-right"><span class="badge badge-champ">First Bowl W</span></div>
+  </div>
+
+  <div class="season-card champ" onclick="">
+    <div><div class="sc-year">2031</div><div class="sc-conf">Sun Belt</div></div>
+    <div>
+      <div class="sc-record">12-2</div>
+      <div class="sc-bowl">Boca Raton Bowl — <span class="w-record">W 49-13</span> vs Missouri State · CCG L 53-55 OD</div>
+      <div class="sc-notable">🏆 First SBC West Title · First Top 25 (#25) · Nagy Jet Award · Eby Heisman Finalist</div>
+    </div>
+    <div class="sc-right"><span class="badge badge-champ">SBC West</span><span class="badge badge-blue">#25</span></div>
+  </div>
+
+  <div class="season-card champ" onclick="">
+    <div><div class="sc-year">2032</div><div class="sc-conf">Sun Belt</div></div>
+    <div>
+      <div class="sc-record">11-3</div>
+      <div class="sc-bowl">CFP R1 — <span class="l-record">L 28-35</span> vs #5 Michigan State</div>
+      <div class="sc-notable">🏆 SBC Champions (45-7 Marshall) · 🌟 Abreu Heisman · FIRST CFP · York 3 Natl Awards</div>
+    </div>
+    <div class="sc-right"><span class="badge badge-champ">SBC Champs</span><span class="badge badge-gold">⚡ CFP</span><span class="badge badge-blue">#16</span></div>
+  </div>
+
+  <div class="season-card champ" onclick="">
+    <div><div class="sc-year">2033</div><div class="sc-conf">Sun Belt</div></div>
+    <div>
+      <div class="sc-record">12-2</div>
+      <div class="sc-bowl">Myrtle Beach Bowl — <span class="w-record">W 63-3</span> vs Navy</div>
+      <div class="sc-notable">🏆 Back-to-Back SBC · 🌟 Laird Heisman (1st) · Mondeaux 1st Round NFL Pick</div>
+    </div>
+    <div class="sc-right"><span class="badge badge-champ">SBC Champs</span><span class="badge badge-blue">#23</span></div>
+  </div>
+
+  <div class="divider"></div>
+  <div class="subsection-title">Big 12 Era (2034–Present)</div>
+
+  <div class="season-card champ" onclick="">
+    <div><div class="sc-year">2034</div><div class="sc-conf">Big 12</div></div>
+    <div>
+      <div class="sc-record">14-2</div>
+      <div class="sc-bowl">Orange Bowl QF <span class="w-record">W 21-17</span> Florida · Fiesta Bowl SF <span class="l-record">L 21-31</span> Oregon</div>
+      <div class="sc-notable">🏆 FIRST Big 12 Title · 🌟 Laird Heisman ×2 · 4 HC offers declined · Final 4 in CFP</div>
+    </div>
+    <div class="sc-right"><span class="badge badge-champ">Big 12 Champs</span><span class="badge badge-gold">⚡ CFP</span><span class="badge badge-blue">#4</span></div>
+  </div>
+
+  <div class="season-card" onclick="">
+    <div><div class="sc-year">2035</div><div class="sc-conf">Big 12</div></div>
+    <div>
+      <div class="sc-record">11-3</div>
+      <div class="sc-bowl">Alamo Bowl — <span class="w-record">W 57-22</span> Utah · CCG L 35-45 Colorado</div>
+      <div class="sc-notable">Back-to-Back Big 12 CCG · Dzubnar Jet Award · Balogh program sack record</div>
+    </div>
+    <div class="sc-right"><span class="badge badge-blue">#12</span></div>
+  </div>
+
+  <div class="season-card champ" onclick="">
+    <div><div class="sc-year">2036</div><div class="sc-conf">Big 12</div></div>
+    <div>
+      <div class="sc-record">15-2</div>
+      <div class="sc-bowl">CFP: W 50-0 CU · W 52-24 Ohio St · W 31-23 Nebraska · <span class="l-record">NCG L 21-48</span> Georgia</div>
+      <div class="sc-notable">🏆 Big 12 · 🌟 Portilla Heisman · Speed 4,735 YDS (record) · CFP Runners-Up</div>
+    </div>
+    <div class="sc-right"><span class="badge badge-champ">Big 12 Champs</span><span class="badge badge-gold">⚡ CFP Final</span><span class="badge badge-blue">#2</span></div>
+  </div>
+
+  <div class="season-card champ" onclick="">
+    <div><div class="sc-year">2037</div><div class="sc-conf">Big 12</div></div>
+    <div>
+      <div class="sc-record">14-2</div>
+      <div class="sc-bowl">🏆 Beat Texas 28-10 · Penn St 52-6 · Georgia 28-25 · <span class="w-record">USC 17-15 walk-off FG</span></div>
+      <div class="sc-notable">🏆 NATIONAL CHAMPIONS · #12 seed · Crook walk-off 26-yd FG · Roland 81-yd pick-six</div>
+    </div>
+    <div class="sc-right"><span class="badge badge-champ">🏆 NATIONAL CHAMPS</span><span class="badge badge-blue">#1</span></div>
+  </div>
+
+  <div class="season-card" onclick="">
+    <div><div class="sc-year">2038</div><div class="sc-conf">Big 12</div></div>
+    <div>
+      <div class="sc-record">9-5</div>
+      <div class="sc-bowl">Alamo Bowl — <span class="l-record">L 28-30</span> Boise State</div>
+      <div class="sc-notable">Big 12 East Champions · CCG loss 21-31 Colorado · Walk-off bowl loss</div>
+    </div>
+    <div class="sc-right"><span class="badge badge-blue">#17</span></div>
+  </div>
+
+</div>
+
+<!-- ══════════════════════════════════════
+     PLAYERS PAGE
+══════════════════════════════════════ -->
+<div class="page" id="page-players">
+
+  <div class="section-header">
+    <div class="section-title">Rosters & <span>Players</span></div>
+    <div class="section-line"></div>
+  </div>
+
+  <div class="player-filters mb-24">
+    <button class="filter-btn active" onclick="filterPlayers('all', this)">All</button>
+    <button class="filter-btn" onclick="filterPlayers('qb', this)">QB</button>
+    <button class="filter-btn" onclick="filterPlayers('hb', this)">HB / RB</button>
+    <button class="filter-btn" onclick="filterPlayers('wr', this)">WR / TE</button>
+    <button class="filter-btn" onclick="filterPlayers('ol', this)">OL</button>
+    <button class="filter-btn" onclick="filterPlayers('dl', this)">DL / EDG</button>
+    <button class="filter-btn" onclick="filterPlayers('lb', this)">LB</button>
+    <button class="filter-btn" onclick="filterPlayers('db', this)">DB</button>
+  </div>
+
+  <div id="players-grid" class="grid-3">
+
+    <!-- QBs -->
+    <div class="player-card" data-pos="qb">
+      <div class="pc-name">Taylor Van Buren</div>
+      <div class="pc-pos-years">QB · 2028–2030 · Transfer: UTSA</div>
+      <div class="pc-stat">12,799 career pass YDS (program record)</div>
+      <div class="pc-stat">99 TDs · 61% completion</div>
+      <div class="pc-stat">Program's first elite QB</div>
+      <div class="pc-awards"><span class="badge badge-blue">Career Pass YDS Record</span></div>
+    </div>
+
+    <div class="player-card" data-pos="qb">
+      <div class="pc-name">Doug Eby</div>
+      <div class="pc-pos-years">QB · 2028–2031</div>
+      <div class="pc-stat">4,066 career pass YDS · 43 TD</div>
+      <div class="pc-stat">1,161 rush YDS (2031) · 17 rush TD</div>
+      <div class="pc-awards"><span class="badge badge-gold">Heisman Finalist 2031</span><span class="badge badge-blue">Dual Threat</span></div>
+    </div>
+
+    <div class="player-card" data-pos="qb">
+      <div class="pc-name">Cortez Kaesivharn</div>
+      <div class="pc-pos-years">QB · 2034–2035 · Marrero, LA</div>
+      <div class="pc-stat">5,761 pass YDS · 71 TDs · 162.9 rating</div>
+      <div class="pc-stat">455 YDS / 8 TD vs Utah (Alamo Bowl record)</div>
+      <div class="pc-awards"><span class="badge badge-gold">NFL Rd. 4</span><span class="badge badge-blue">Local Product</span></div>
+    </div>
+
+    <div class="player-card" data-pos="qb">
+      <div class="pc-name">Joey Speed</div>
+      <div class="pc-pos-years">QB · 2035–2037</div>
+      <div class="pc-stat">4,735 pass YDS (2036 — single-season record)</div>
+      <div class="pc-stat">218.3 RTG vs Penn St (CFP program record)</div>
+      <div class="pc-awards"><span class="badge badge-champ">2037 National Champion</span><span class="badge badge-blue">Season Pass YDS Record</span></div>
+    </div>
+
+    <div class="player-card" data-pos="qb">
+      <div class="pc-name">Julius Little</div>
+      <div class="pc-pos-years">QB · 2037– · True Freshman</div>
+      <div class="pc-stat">First collegiate snap = sidearm TD to Rust vs Ole Miss</div>
+      <div class="pc-stat">In the monsoon rain in Oxford</div>
+      <div class="pc-awards"><span class="badge badge-gold">Successor</span><span class="badge badge-champ">National Champion</span></div>
+    </div>
+
+    <!-- HBs -->
+    <div class="player-card" data-pos="hb">
+      <div class="pc-name">Jaydon Wright</div>
+      <div class="pc-pos-years">HB · 2025–2028</div>
+      <div class="pc-stat">228 career REC (program HB record)</div>
+      <div class="pc-stat">3,706 all-purpose YDS · 31 TDs</div>
+      <div class="pc-awards"><span class="badge badge-gold">Doak Walker 2027</span><span class="badge badge-blue">First National Award</span></div>
+    </div>
+
+    <div class="player-card" data-pos="hb">
+      <div class="pc-name">James Jackson</div>
+      <div class="pc-pos-years">HB · 2027–2030 · 2-star recruit</div>
+      <div class="pc-stat">4,012 all-purpose YDS · 34 TDs</div>
+      <div class="pc-stat">8× Sun Belt OPotW · 2-star to All-American</div>
+      <div class="pc-awards"><span class="badge badge-gold">Doak Walker 2030</span><span class="badge badge-blue">1st Team All-American</span></div>
+    </div>
+
+    <div class="player-card" data-pos="hb">
+      <div class="pc-name">Barry Abreu</div>
+      <div class="pc-pos-years">HB · 2030–2032 · Transfer: Ark. State</div>
+      <div class="pc-stat">6,321 all-purpose YDS · 65 total TDs</div>
+      <div class="pc-stat">First Heisman Trophy in program history</div>
+      <div class="pc-awards"><span class="badge badge-champ">🏆 Heisman 2032</span><span class="badge badge-gold">Maxwell · Walter Camp · Doak Walker</span></div>
+    </div>
+
+    <div class="player-card" data-pos="hb">
+      <div class="pc-name">James Laird</div>
+      <div class="pc-pos-years">HB · 2033–2034 · Transfer: TCU</div>
+      <div class="pc-stat">4,195 career rush YDS · 55 TDs (records)</div>
+      <div class="pc-stat">10.3 YPC in 2034 · 2,183 YDS single-season record</div>
+      <div class="pc-awards"><span class="badge badge-champ">🏆 Heisman 2033</span><span class="badge badge-champ">🏆 Heisman 2034</span><span class="badge badge-gold">Greatest RB in Program History</span></div>
+    </div>
+
+    <div class="player-card" data-pos="hb">
+      <div class="pc-name">Tyler Portilla</div>
+      <div class="pc-pos-years">HB · 2032–2036</div>
+      <div class="pc-stat">1,951 rush YDS / 25 TD (2036 Heisman season)</div>
+      <div class="pc-stat">9.2 YPC · 34 total TDs career · NFL Rd. 2</div>
+      <div class="pc-awards"><span class="badge badge-champ">🏆 Heisman 2036</span><span class="badge badge-gold">Maxwell · Walter Camp · Doak Walker</span><span class="badge badge-blue">4× Conf. Champ</span></div>
+    </div>
+
+    <div class="player-card" data-pos="hb">
+      <div class="pc-name">Isaiah Pryor</div>
+      <div class="pc-pos-years">HB · 2035–2037</div>
+      <div class="pc-stat">1,802 career rush YDS · 7.4 avg</div>
+      <div class="pc-stat">Peach Bowl: 279 YDS / 3 TD vs Georgia</div>
+      <div class="pc-awards"><span class="badge badge-champ">National Champion</span><span class="badge badge-gold">Doak Walker #3 (2037)</span><span class="badge badge-blue">NFL Rd. 3</span></div>
+    </div>
+
+    <!-- WR / TE -->
+    <div class="player-card" data-pos="wr">
+      <div class="pc-name">Luis Valenzuela</div>
+      <div class="pc-pos-years">WR · 2030–2033</div>
+      <div class="pc-stat">3,809 rec YDS (program WR record)</div>
+      <div class="pc-stat">243 REC · 39 TDs · Only 1,000-yd WR in 2033</div>
+      <div class="pc-awards"><span class="badge badge-blue">WR Rec YDS Record</span><span class="badge badge-blue">WR TD Record</span></div>
+    </div>
+
+    <div class="player-card" data-pos="wr">
+      <div class="pc-name">Jeremy Nagy</div>
+      <div class="pc-pos-years">WR · 2029–2031</div>
+      <div class="pc-stat">First Jet Award winner in program history (2031)</div>
+      <div class="pc-awards"><span class="badge badge-gold">Jet Award 2031</span><span class="badge badge-blue">First ULM Winner</span></div>
+    </div>
+
+    <div class="player-card" data-pos="wr">
+      <div class="pc-name">Frank Dzubnar</div>
+      <div class="pc-pos-years">WR/KR · 2032–2035</div>
+      <div class="pc-stat">466 rec YDS / 20.3 avg in 2035</div>
+      <div class="pc-stat">5 PR TDs in 2035 · 101-YD KR TD in 2035 CCG</div>
+      <div class="pc-awards"><span class="badge badge-gold">Jet Award 2035</span><span class="badge badge-blue">Returner</span></div>
+    </div>
+
+    <div class="player-card" data-pos="wr">
+      <div class="pc-name">Larry Rust</div>
+      <div class="pc-pos-years">TE · 2036–2037</div>
+      <div class="pc-stat">2,191 career YDS · 143 REC · 24 TDs</div>
+      <div class="pc-stat">NCG OPOW vs USC · Played through Q2 injury in title game</div>
+      <div class="pc-awards"><span class="badge badge-champ">🏆 John Mackey Award 2037</span><span class="badge badge-champ">National Champion</span></div>
+    </div>
+
+    <!-- OL -->
+    <div class="player-card" data-pos="ol">
+      <div class="pc-name">Niles Mondeaux</div>
+      <div class="pc-pos-years">RT · 2032–2033 · Transfer: SMU</div>
+      <div class="pc-stat">97 OVR · 0 sacks allowed in 2033</div>
+      <div class="pc-stat">Anchored #1 rush offense (204.2 YPG)</div>
+      <div class="pc-awards"><span class="badge badge-champ">🏆 1st Round NFL Pick</span><span class="badge badge-blue">First 1st-Rounder in Program History</span></div>
+    </div>
+
+    <div class="player-card" data-pos="ol">
+      <div class="pc-name">Joaquin Gallon</div>
+      <div class="pc-pos-years">C · 2032–2034 · Transfer: TCU</div>
+      <div class="pc-stat">0 sacks allowed in entire college career (32 GP)</div>
+      <div class="pc-awards"><span class="badge badge-blue">3× Conf. Champ</span><span class="badge badge-gold">Zero Sacks Allowed</span></div>
+    </div>
+
+    <div class="player-card" data-pos="ol">
+      <div class="pc-name">Glenn Hagg</div>
+      <div class="pc-pos-years">C · 2029</div>
+      <div class="pc-stat">0 sacks allowed at ULM · 1st Team All-Sun Belt</div>
+      <div class="pc-awards"><span class="badge badge-gold">NFL Rd. 7</span><span class="badge badge-blue">First NFL Pick (Obonga Era)</span></div>
+    </div>
+
+    <!-- DL / EDG -->
+    <div class="player-card" data-pos="dl">
+      <div class="pc-name">Joey Latimer</div>
+      <div class="pc-pos-years">LEDG · 2028–2031</div>
+      <div class="pc-stat">19.5 SCK in 2031 (single-season record)</div>
+      <div class="pc-stat">4 national awards in a single season (2031)</div>
+      <div class="pc-awards"><span class="badge badge-gold">Bednarik · Nagurski · Lombardi · DE of Year</span></div>
+    </div>
+
+    <div class="player-card" data-pos="dl">
+      <div class="pc-name">Cameron Balogh</div>
+      <div class="pc-pos-years">LEDG · 2032–2035</div>
+      <div class="pc-stat">41.5 career SCK (program record) · 78 TFL</div>
+      <div class="pc-stat">18.5 SCK in 2035 · Final game set career SCK record</div>
+      <div class="pc-awards"><span class="badge badge-blue">Program Sack Record</span><span class="badge badge-gold">NFL Rd. 7</span></div>
+    </div>
+
+    <div class="player-card" data-pos="dl">
+      <div class="pc-name">Tua Chiu</div>
+      <div class="pc-pos-years">REDG · 2035–2036 · Transfer: Ole Miss→Stanford→Cal→ULM</div>
+      <div class="pc-stat">19.5 SCK in 2036 · Big 12 single-season SCK record</div>
+      <div class="pc-stat">6.0 SCK in a single game vs SMU (Senior Night 2036)</div>
+      <div class="pc-awards"><span class="badge badge-blue">Nat'l 2nd Team AA</span><span class="badge badge-gold">NFL Rd. 2</span></div>
+    </div>
+
+    <div class="player-card" data-pos="dl">
+      <div class="pc-name">Nolan Schleuger</div>
+      <div class="pc-pos-years">LEDG · 2034–2037</div>
+      <div class="pc-stat">27 career SCK · 8× Big 12 DPOW</div>
+      <div class="pc-stat">NCG: forced Cummins throw → Roland 81-yd pick-six</div>
+      <div class="pc-awards"><span class="badge badge-champ">National Champion</span><span class="badge badge-blue">Nat'l 2nd Team AA 2037</span></div>
+    </div>
+
+    <div class="player-card" data-pos="dl">
+      <div class="pc-name">Justice Golden</div>
+      <div class="pc-pos-years">DT · 2033–2037</div>
+      <div class="pc-stat">74 career TAK · 37 TFL · 23.5 career SCK</div>
+      <div class="pc-awards"><span class="badge badge-champ">🏆 NFL 1st Round Pick</span><span class="badge badge-blue">1st Team All-Big 12</span></div>
+    </div>
+
+    <!-- LBs -->
+    <div class="player-card" data-pos="lb">
+      <div class="pc-name">Jeff Schaffer</div>
+      <div class="pc-pos-years">MIKE · 2035–2037 · Transfer: Notre Dame</div>
+      <div class="pc-stat">9× Big 12 DPOW · 76 TAK · 8 TFL · 3 INT (2037)</div>
+      <div class="pc-stat">NCG captain · Final home INT set up comeback vs TCU</div>
+      <div class="pc-awards"><span class="badge badge-champ">National Champion</span><span class="badge badge-gold">NFL Rd. 4</span></div>
+    </div>
+
+    <div class="player-card" data-pos="lb">
+      <div class="pc-name">Leati Bullitt</div>
+      <div class="pc-pos-years">WILL · 2037 · Transfer: Clemson</div>
+      <div class="pc-stat">102 TAK · 23 TFL · 1 SCK</div>
+      <div class="pc-awards"><span class="badge badge-champ">National Champion</span><span class="badge badge-gold">NFL Rd. 2</span><span class="badge badge-blue">Big 12 1st Team</span></div>
+    </div>
+
+    <!-- DBs -->
+    <div class="player-card" data-pos="db">
+      <div class="pc-name">Kamryn Moats</div>
+      <div class="pc-pos-years">SS · 2025–2029</div>
+      <div class="pc-stat">259 career TAK · Championship cornerstone</div>
+      <div class="pc-stat">Later became GA at ULM</div>
+      <div class="pc-awards"><span class="badge badge-blue">1st Team All-American 2029</span></div>
+    </div>
+
+    <div class="player-card" data-pos="db">
+      <div class="pc-name">Ty York</div>
+      <div class="pc-pos-years">SS · 2030–2032</div>
+      <div class="pc-stat">342 career TAK · 75 TFL · 16.5 SCK · 10 INT</div>
+      <div class="pc-awards"><span class="badge badge-gold">Bednarik · Nagurski · Jim Thorpe</span><span class="badge badge-blue">2× 1st Team All-American</span></div>
+    </div>
+
+    <div class="player-card" data-pos="db">
+      <div class="pc-name">Damon Hanoian</div>
+      <div class="pc-pos-years">CB · 2029–2033</div>
+      <div class="pc-stat">14 career INTs (program record)</div>
+      <div class="pc-stat">9 INT in 2030 as a freshman</div>
+      <div class="pc-awards"><span class="badge badge-blue">Career INT Record</span></div>
+    </div>
+
+    <div class="player-card" data-pos="db">
+      <div class="pc-name">Jelani Roland</div>
+      <div class="pc-pos-years">CB · 2035–2037</div>
+      <div class="pc-stat">2× Natl. DPOW (postseason)</div>
+      <div class="pc-stat">NCG: 81-YD pick-six off Schleuger pressure. Won the title.</div>
+      <div class="pc-awards"><span class="badge badge-champ">National Champion</span><span class="badge badge-gold">NCG DPOW</span></div>
+    </div>
+
+    <div class="player-card" data-pos="db">
+      <div class="pc-name">Trindon Uzomah</div>
+      <div class="pc-pos-years">CB · 2036–2037</div>
+      <div class="pc-stat">5 INT · 128 INT YDS · 64 TAK</div>
+      <div class="pc-awards"><span class="badge badge-gold">Jim Thorpe Award (10th)</span><span class="badge badge-champ">National Champion</span></div>
+    </div>
+
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════
+     STATS DATABASE
+══════════════════════════════════════ -->
+<div class="page" id="page-stats">
+
+  <div class="section-header">
+    <div class="section-title">Stats <span>Database</span></div>
+    <div class="section-line"></div>
+  </div>
+
+  <div class="stats-tabs mb-24">
+    <button class="stats-tab active" onclick="showStatsPanel('career', this)">Career Records</button>
+    <button class="stats-tab" onclick="showStatsPanel('season', this)">Single-Season Records</button>
+    <button class="stats-tab" onclick="showStatsPanel('game', this)">Single-Game Records</button>
+    <button class="stats-tab" onclick="showStatsPanel('nfl', this)">NFL Draft History</button>
+  </div>
+
+  <!-- Career Records -->
+  <div class="stats-panel active" id="panel-career">
+    <div class="subsection-title mb-16">Career Records — Obonga Era</div>
+    <div class="table-wrap mb-32">
+      <table class="data-table">
+        <thead><tr>
+          <th>Category</th><th>Player</th><th>Record</th><th>Years</th><th>Notes</th>
+        </tr></thead>
+        <tbody>
+          <tr><td class="gold">Passing Yards</td><td class="highlight">Taylor Van Buren</td><td class="gold">12,799</td><td class="text-dim">2028–2030</td><td>99 TDs · 61% completion</td></tr>
+          <tr><td class="gold">Passing TDs</td><td class="highlight">Taylor Van Buren</td><td class="gold">99</td><td class="text-dim">2028–2030</td><td>Program record</td></tr>
+          <tr><td class="gold">Rushing Yards</td><td class="highlight">James Laird</td><td class="gold">4,195</td><td class="text-dim">2033–2034</td><td>2× Heisman · 55 TDs</td></tr>
+          <tr><td class="gold">Rushing TDs</td><td class="highlight">James Laird</td><td class="gold">55</td><td class="text-dim">2033–2034</td><td>Program record by wide margin</td></tr>
+          <tr><td class="gold">WR Receiving Yards</td><td class="highlight">Luis Valenzuela</td><td class="gold">3,809</td><td class="text-dim">2030–2033</td><td>243 REC · 39 TDs</td></tr>
+          <tr><td class="gold">WR Receiving TDs</td><td class="highlight">Luis Valenzuela</td><td class="gold">39</td><td class="text-dim">2030–2033</td><td>Only 1,000-yd WR in 2033</td></tr>
+          <tr><td class="gold">TE Receiving Yards</td><td class="highlight">Larry Rust</td><td class="gold">2,191</td><td class="text-dim">2036–2037</td><td>143 REC · 24 TD · Mackey Award</td></tr>
+          <tr><td class="gold">HB Receptions</td><td class="highlight">Jaydon Wright</td><td class="gold">228</td><td class="text-dim">2025–2028</td><td>Doak Walker 2027</td></tr>
+          <tr><td class="gold">Career Sacks</td><td class="highlight">Cameron Balogh</td><td class="gold">41.5</td><td class="text-dim">2032–2035</td><td>78 TFL</td></tr>
+          <tr><td class="gold">Career Tackles</td><td class="highlight">Joey Crabtree</td><td class="gold">261</td><td class="text-dim">2034–2038</td><td>Transfer from Mississippi State</td></tr>
+          <tr><td class="gold">Career Interceptions</td><td class="highlight">Damon Hanoian</td><td class="gold">14</td><td class="text-dim">2029–2033</td><td>9 INT in 2030 alone as a freshman</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- Single-Season Records -->
+  <div class="stats-panel" id="panel-season">
+    <div class="subsection-title mb-16">Single-Season Records</div>
+    <div class="table-wrap mb-32">
+      <table class="data-table">
+        <thead><tr>
+          <th>Category</th><th>Player</th><th>Record</th><th>Year</th><th>Notes</th>
+        </tr></thead>
+        <tbody>
+          <tr><td class="gold">Passing Yards</td><td class="highlight">Joey Speed</td><td class="gold">4,735</td><td class="text-dim">2036</td><td>Broke Van Buren's 3,702 (2028)</td></tr>
+          <tr><td class="gold">Rushing Yards</td><td class="highlight">James Laird</td><td class="gold">2,183</td><td class="text-dim">2034</td><td>Heisman season · 10.3 YPC</td></tr>
+          <tr><td class="gold">Rushing TDs</td><td class="highlight">James Laird</td><td class="gold">25</td><td class="text-dim">2033</td><td>Sun Belt single-season record</td></tr>
+          <tr><td class="gold">WR Receiving Yards</td><td class="highlight">Luis Valenzuela</td><td class="gold">1,024</td><td class="text-dim">2033</td><td>Only 1,000-yd WR in 2033</td></tr>
+          <tr><td class="gold">QB Rushing Yards</td><td class="highlight">Doug Eby</td><td class="gold">1,161</td><td class="text-dim">2031</td><td>Heisman Finalist · 17 rush TDs</td></tr>
+          <tr><td class="gold">Single-Season Sacks</td><td class="highlight">Joey Latimer</td><td class="gold">19.5</td><td class="text-dim">2031</td><td>4 national awards that year</td></tr>
+          <tr><td class="gold">Single-Season Tackles</td><td class="highlight">Joey Crabtree</td><td class="gold">114</td><td class="text-dim">2036</td><td>1 INT · 13 TFL · 2× Big 12 DPOW</td></tr>
+          <tr><td class="gold">Single-Season INTs</td><td class="highlight">Damon Hanoian</td><td class="gold">9</td><td class="text-dim">2030</td><td>As a freshman CB</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- Single-Game Records -->
+  <div class="stats-panel" id="panel-game">
+    <div class="subsection-title mb-16">Single-Game Records</div>
+    <div class="table-wrap mb-32">
+      <table class="data-table">
+        <thead><tr>
+          <th>Category</th><th>Player</th><th>Record</th><th>Year</th><th>Opponent / Notes</th>
+        </tr></thead>
+        <tbody>
+          <tr><td class="gold">Rush Yards</td><td class="highlight">James Laird</td><td class="gold">295 YDS</td><td class="text-dim">2034</td><td>vs #9 Oklahoma State · 4 TD · ULM to #14</td></tr>
+          <tr><td class="gold">Receptions</td><td class="highlight">Jaydon Wright</td><td class="gold">20 REC</td><td class="text-dim">2027</td><td>Doak Walker season</td></tr>
+          <tr><td class="gold">QB Passing (YDS + TD)</td><td class="highlight">Cortez Kaesivharn</td><td class="gold">455 YDS / 8 TD</td><td class="text-dim">2035</td><td>Alamo Bowl vs Utah · Greatest passing performance in program history</td></tr>
+          <tr><td class="gold">QB Passer Rating</td><td class="highlight">Joey Speed</td><td class="gold">218.3 RTG</td><td class="text-dim">2037</td><td>vs Penn State (CFP Sugar Bowl) · 24/32 · 389 YDS · 4 TD</td></tr>
+          <tr><td class="gold">Receiving (TE)</td><td class="highlight">Larry Rust</td><td class="gold">163 YDS</td><td class="text-dim">2037</td><td>vs Southern Miss · 6 REC · 1 TD · 75-yd bomb</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- NFL Draft -->
+  <div class="stats-panel" id="panel-nfl">
+    <div class="subsection-title mb-16">NFL Draft History — Obonga Era</div>
+
+    <div class="grid-5 mb-24">
+      <div class="stat-block"><div class="stat-num">20+</div><div class="stat-label">Total Picks</div></div>
+      <div class="stat-block"><div class="stat-num">2</div><div class="stat-label">1st Round Picks</div></div>
+      <div class="stat-block"><div class="stat-num">2033</div><div class="stat-label">First 1st-Rounder</div></div>
+      <div class="stat-block"><div class="stat-num">2037</div><div class="stat-label">Most Picks (Season)</div></div>
+      <div class="stat-block"><div class="stat-num">11</div><div class="stat-label">2037 Draft Picks</div></div>
+    </div>
+
+    <div class="table-wrap">
+      <div class="draft-pick" style="background:var(--dark-4);border-bottom:1px solid var(--border-bright);">
+        <div style="font-family:'Barlow Condensed',sans-serif;font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--gold);font-weight:700;">Rd</div>
+        <div style="font-family:'Barlow Condensed',sans-serif;font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--gold);font-weight:700;">Player</div>
+        <div style="font-family:'Barlow Condensed',sans-serif;font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--gold);font-weight:700;text-align:right;">Year · Pos · Notes</div>
+      </div>
+      <div class="draft-pick"><div class="dp-round">7<div class="dp-sub">2029</div></div><div><div style="color:var(--text);font-weight:600;">Glenn Hagg</div><div style="color:var(--text-muted);font-size:12px;">C · First NFL Draft pick under Obonga · 0 sacks allowed</div></div><div style="text-align:right;"><span class="badge badge-blue">C</span></div></div>
+      <div class="draft-pick"><div class="dp-round">4<div class="dp-sub">2032</div></div><div><div style="color:var(--text);font-weight:600;">Barry Abreu</div><div style="color:var(--text-muted);font-size:12px;">HB · Heisman winner · 6,321 all-purpose YDS · 65 TDs</div></div><div style="text-align:right;"><span class="badge badge-gold">Heisman</span></div></div>
+      <div class="draft-pick" style="background:rgba(200,151,43,0.05)"><div class="dp-round" style="color:#FFD700;">1<div class="dp-sub">2033</div></div><div><div style="color:var(--gold-light);font-weight:700;">Niles Mondeaux ⭐</div><div style="color:var(--text-dim);font-size:12px;">RT · FIRST 1st-Round pick in program history · 97 OVR · 0 sacks allowed 2033</div></div><div style="text-align:right;"><span class="badge badge-champ">1st Round</span></div></div>
+      <div class="draft-pick"><div class="dp-round">4<div class="dp-sub">2033</div></div><div><div style="color:var(--text);font-weight:600;">Jacoby Ware</div><div style="color:var(--text-muted);font-size:12px;">LG · 1st Team All-Sun Belt · 2× SBC Champion</div></div><div style="text-align:right;"><span class="badge badge-blue">LG</span></div></div>
+      <div class="draft-pick"><div class="dp-round">4<div class="dp-sub">2035</div></div><div><div style="color:var(--text);font-weight:600;">Cortez Kaesivharn</div><div style="color:var(--text-muted);font-size:12px;">QB · 5,761 pass YDS · 71 TDs · Local Marrero LA product</div></div><div style="text-align:right;"><span class="badge badge-blue">QB</span></div></div>
+      <div class="draft-pick"><div class="dp-round">4<div class="dp-sub">2035</div></div><div><div style="color:var(--text);font-weight:600;">Delontae Kight</div><div style="color:var(--text-muted);font-size:12px;">HB · 995 rush YDS · 8.6 YPC · 1st Team All-Big 12</div></div><div style="text-align:right;"><span class="badge badge-blue">HB</span></div></div>
+      <div class="draft-pick"><div class="dp-round">2<div class="dp-sub">2036</div></div><div><div style="color:var(--text);font-weight:600;">Tyler Portilla</div><div style="color:var(--text-muted);font-size:12px;">HB · Heisman · 2,293 rush YDS · 25 TD · 9.2 YPC</div></div><div style="text-align:right;"><span class="badge badge-gold">Heisman</span></div></div>
+      <div class="draft-pick"><div class="dp-round">2<div class="dp-sub">2036</div></div><div><div style="color:var(--text);font-weight:600;">Tua Chiu</div><div style="color:var(--text-muted);font-size:12px;">REDG · 19.5 sacks · 1st Team All-Big 12</div></div><div style="text-align:right;"><span class="badge badge-blue">REDG</span></div></div>
+      <div class="draft-pick" style="background:rgba(200,151,43,0.05)"><div class="dp-round" style="color:#FFD700;">1<div class="dp-sub">2037</div></div><div><div style="color:var(--gold-light);font-weight:700;">Justice Golden ⭐</div><div style="color:var(--text-dim);font-size:12px;">DT · 74 career TAK · 37 TFL · 23.5 career SCK · 1st Team All-Big 12</div></div><div style="text-align:right;"><span class="badge badge-champ">1st Round</span></div></div>
+      <div class="draft-pick"><div class="dp-round">2<div class="dp-sub">2037</div></div><div><div style="color:var(--text);font-weight:600;">Deontay Cantrell</div><div style="color:var(--text-muted);font-size:12px;">DT · Early draft · 22.5 career sacks</div></div><div style="text-align:right;"><span class="badge badge-blue">DT</span></div></div>
+      <div class="draft-pick"><div class="dp-round">2<div class="dp-sub">2037</div></div><div><div style="color:var(--text);font-weight:600;">Leati Bullitt</div><div style="color:var(--text-muted);font-size:12px;">WILL · 102 TAK · 23 TFL · Transfer from Clemson</div></div><div style="text-align:right;"><span class="badge badge-blue">WILL</span></div></div>
+      <div class="draft-pick"><div class="dp-round">3<div class="dp-sub">2037</div></div><div><div style="color:var(--text);font-weight:600;">Isaiah Pryor</div><div style="color:var(--text-muted);font-size:12px;">HB · Early draft · 1,802 career rush YDS · Peach Bowl 212 YDS 3 TD</div></div><div style="text-align:right;"><span class="badge badge-blue">HB</span></div></div>
+      <div class="draft-pick"><div class="dp-round">4<div class="dp-sub">2037</div></div><div><div style="color:var(--text);font-weight:600;">Jeff Schaffer</div><div style="color:var(--text-muted);font-size:12px;">MIKE · 9× Big 12 DPOW · Transfer from Notre Dame</div></div><div style="text-align:right;"><span class="badge badge-blue">MIKE</span></div></div>
+      <div class="draft-pick"><div class="dp-round">5<div class="dp-sub">2038</div></div><div><div style="color:var(--text);font-weight:600;">Ethan Onwuasor</div><div style="color:var(--text-muted);font-size:12px;">RT · 61 GP · 6 career sacks allowed · 3 championship rings</div></div><div style="text-align:right;"><span class="badge badge-blue">RT</span></div></div>
+    </div>
+  </div>
+
+</div>
+
+<!-- ══════════════════════════════════════
+     AWARDS & HONORS
+══════════════════════════════════════ -->
+<div class="page" id="page-awards">
+
+  <div class="section-header">
+    <div class="section-title">Awards & <span>Honors</span></div>
+    <div class="section-line"></div>
+  </div>
+
+  <div class="grid-4 mb-32">
+    <div class="stat-block"><div class="stat-num">4</div><div class="stat-label">Heisman Trophies</div></div>
+    <div class="stat-block"><div class="stat-num">2</div><div class="stat-label">Jet Awards</div></div>
+    <div class="stat-block"><div class="stat-num">1</div><div class="stat-label">John Mackey Award</div></div>
+    <div class="stat-block"><div class="stat-num">8+</div><div class="stat-label">Doak Walker Awards</div></div>
+  </div>
+
+  <div class="subsection-title">Heisman Trophy Winners</div>
+  <div class="grid-4 mb-32">
+    <div class="card" style="text-align:center;border-color:rgba(200,151,43,0.4);">
+      <div style="font-size:36px;margin-bottom:8px;">🏆</div>
+      <div style="font-family:'Bebas Neue',sans-serif;font-size:24px;color:var(--gold);">Barry Abreu</div>
+      <div style="font-size:13px;color:var(--text-dim);margin-top:4px;">HB · 2032</div>
+      <div style="font-size:12px;color:var(--text-muted);margin-top:6px;">Maxwell · Walter Camp · Doak Walker<br>First Heisman in program history</div>
+    </div>
+    <div class="card" style="text-align:center;border-color:rgba(200,151,43,0.4);">
+      <div style="font-size:36px;margin-bottom:8px;">🏆</div>
+      <div style="font-family:'Bebas Neue',sans-serif;font-size:24px;color:var(--gold);">James Laird</div>
+      <div style="font-size:13px;color:var(--text-dim);margin-top:4px;">HB · 2033</div>
+      <div style="font-size:12px;color:var(--text-muted);margin-top:6px;">Maxwell · Walter Camp · Doak Walker<br>25 rush TDs (SBC record)</div>
+    </div>
+    <div class="card" style="text-align:center;border-color:rgba(200,151,43,0.4);">
+      <div style="font-size:36px;margin-bottom:8px;">🏆</div>
+      <div style="font-family:'Bebas Neue',sans-serif;font-size:24px;color:var(--gold);">James Laird</div>
+      <div style="font-size:13px;color:var(--text-dim);margin-top:4px;">HB · 2034</div>
+      <div style="font-size:12px;color:var(--text-muted);margin-top:6px;">Maxwell · Walter Camp · Doak Walker<br>2,183 rush YDS · 10.3 YPC</div>
+    </div>
+    <div class="card" style="text-align:center;border-color:rgba(200,151,43,0.4);">
+      <div style="font-size:36px;margin-bottom:8px;">🏆</div>
+      <div style="font-family:'Bebas Neue',sans-serif;font-size:24px;color:var(--gold);">Tyler Portilla</div>
+      <div style="font-size:13px;color:var(--text-dim);margin-top:4px;">HB · 2036</div>
+      <div style="font-size:12px;color:var(--text-muted);margin-top:6px;">Maxwell · Walter Camp · Doak Walker<br>1,951 rush YDS · 25 TD · 9.2 YPC</div>
+    </div>
+  </div>
+
+  <div class="subsection-title">All National Award Winners</div>
+  <div class="table-wrap">
+    <table class="data-table">
+      <thead><tr><th>Year</th><th>Award</th><th>Player</th><th>Position</th><th>Notes</th></tr></thead>
+      <tbody>
+        <tr><td class="text-dim">2027</td><td class="gold">Doak Walker Award</td><td class="highlight">Jaydon Wright</td><td>HB</td><td>First major national award in program history</td></tr>
+        <tr><td class="text-dim">2031</td><td class="gold">Jet Award</td><td class="highlight">Jeremy Nagy</td><td>WR</td><td>First ULM Jet Award winner ever</td></tr>
+        <tr><td class="text-dim">2031</td><td class="text-dim">Heisman Finalist</td><td class="highlight">Doug Eby</td><td>QB</td><td>2nd in Heisman voting</td></tr>
+        <tr><td class="text-dim">2032</td><td class="gold">Heisman Trophy</td><td class="highlight">Barry Abreu</td><td>HB</td><td>Also Maxwell, Walter Camp, Doak Walker</td></tr>
+        <tr><td class="text-dim">2032</td><td class="gold">Bednarik / Nagurski / Jim Thorpe</td><td class="highlight">Ty York</td><td>SS</td><td>Three national defensive awards in one season</td></tr>
+        <tr><td class="text-dim">2033</td><td class="gold">Heisman Trophy</td><td class="highlight">James Laird</td><td>HB</td><td>1st of 2 consecutive Heismans</td></tr>
+        <tr><td class="text-dim">2033</td><td class="gold">Bednarik / Nagurski / Lombardi / DE of Year</td><td class="highlight">Joey Latimer</td><td>LEDG</td><td>4 awards in a single season</td></tr>
+        <tr><td class="text-dim">2034</td><td class="gold">Heisman Trophy</td><td class="highlight">James Laird</td><td>HB</td><td>2nd consecutive Heisman</td></tr>
+        <tr><td class="text-dim">2035</td><td class="gold">Jet Award</td><td class="highlight">Frank Dzubnar</td><td>WR/KR</td><td>2nd ULM winner</td></tr>
+        <tr><td class="text-dim">2035</td><td class="text-dim">Doak Walker (3rd)</td><td class="highlight">Tyler Portilla</td><td>HB</td><td>First major recognition for Portilla</td></tr>
+        <tr><td class="text-dim">2036</td><td class="gold">Heisman Trophy</td><td class="highlight">Tyler Portilla</td><td>HB</td><td>1,951 rush YDS · 25 TD · 9.2 YPC</td></tr>
+        <tr><td class="text-dim">2037</td><td class="gold">John Mackey Award</td><td class="highlight">Larry Rust</td><td>TE</td><td>First in program history at TE</td></tr>
+        <tr><td class="text-dim">2037</td><td class="text-dim">Doak Walker (3rd)</td><td class="highlight">Isaiah Pryor</td><td>HB</td><td>Peach Bowl hero</td></tr>
+        <tr><td class="text-dim">2037</td><td class="text-dim">Jim Thorpe (10th)</td><td class="highlight">Trindon Uzomah</td><td>CB</td><td>5 INT · 128 INT YDS</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+</div>
+
+<!-- ══════════════════════════════════════
+     HALL OF FAME
+══════════════════════════════════════ -->
+<div class="page" id="page-hof">
+
+  <div class="section-header">
+    <div class="section-title">Hall of <span>Fame</span></div>
+    <div class="section-line"></div>
+  </div>
+
+  <div class="note-box">The Ring of Honor features the greatest players of the Obonga Era. Hall of Fame Stars recognizes elite contributors who defined the dynasty.</div>
+
+  <div class="subsection-title">Ring of Honor — The Greatest</div>
+  <div class="grid-2 mb-40">
+
+    <div class="hof-card">
+      <div class="hof-tier">Ring of Honor</div>
+      <div class="hof-name">James Laird</div>
+      <div class="hof-pos-years">HB · 2033–2034 · Transfer: TCU</div>
+      <div class="hof-bio">The greatest running back in program history. Two consecutive Heisman Trophies, Maxwell Awards, Walter Camp Awards, and Doak Walker Awards. 4,195 career rush yards. 55 touchdowns. An otherworldly 10.3 YPC in his 2034 Heisman season. Ran for 295 yards in a single game against #9 Oklahoma State.</div>
+      <div class="pc-awards">
+        <span class="badge badge-champ">🏆 Heisman 2033</span>
+        <span class="badge badge-champ">🏆 Heisman 2034</span>
+        <span class="badge badge-gold">2× Maxwell</span>
+        <span class="badge badge-gold">2× Walter Camp</span>
+        <span class="badge badge-gold">2× Doak Walker</span>
+      </div>
+    </div>
+
+    <div class="hof-card">
+      <div class="hof-tier">Ring of Honor</div>
+      <div class="hof-name">Barry Abreu</div>
+      <div class="hof-pos-years">HB · 2030–2032 · Transfer: Arkansas State</div>
+      <div class="hof-bio">ULM's first Heisman Trophy winner. The player who put Monroe on the national map. 6,321 all-purpose yards and 65 total touchdowns across his career. Won the Maxwell, Walter Camp, and Doak Walker alongside his Heisman in 2032. The first player to make a Power 4 scout look twice.</div>
+      <div class="pc-awards">
+        <span class="badge badge-champ">🏆 Heisman 2032</span>
+        <span class="badge badge-gold">Maxwell · Walter Camp · Doak Walker</span>
+        <span class="badge badge-blue">NFL Rd. 4</span>
+      </div>
+    </div>
+
+    <div class="hof-card">
+      <div class="hof-tier">Ring of Honor</div>
+      <div class="hof-name">Tyler Portilla</div>
+      <div class="hof-pos-years">HB · 2032–2036</div>
+      <div class="hof-bio">A 4-year Warhawk who won 4 conference championships and one national title. His 2036 Heisman season produced 1,951 rushing yards and 25 touchdowns at a 9.2 YPC clip. A true program builder who was there for both the Sun Belt and Big 12 eras.</div>
+      <div class="pc-awards">
+        <span class="badge badge-champ">🏆 Heisman 2036</span>
+        <span class="badge badge-blue">4× Conf. Champion</span>
+        <span class="badge badge-gold">NFL Rd. 2</span>
+      </div>
+    </div>
+
+    <div class="hof-card">
+      <div class="hof-tier">Ring of Honor</div>
+      <div class="hof-name">Niles Mondeaux</div>
+      <div class="hof-pos-years">RT · 2032–2033 · Transfer: SMU</div>
+      <div class="hof-bio">The first first-round NFL draft pick in ULM program history. A 97 OVR anchor who allowed zero sacks in 2033 and was the cornerstone of the program's #1 rushing offense at 204.2 yards per game. His presence was the difference in back-to-back Sun Belt championships.</div>
+      <div class="pc-awards">
+        <span class="badge badge-champ">🏆 1st Round NFL Pick</span>
+        <span class="badge badge-blue">97 OVR</span>
+        <span class="badge badge-gold">0 Sacks Allowed 2033</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="subsection-title">Hall of Fame Stars</div>
+  <div class="grid-3">
+    <div class="hof-card"><div class="hof-tier">Hall of Fame</div><div class="hof-name">Taylor Van Buren</div><div class="hof-pos-years">QB · 2028–2030 · Transfer: UTSA</div><div class="hof-bio">Program's first elite quarterback. Holds the career passing yards record (12,799) and TD record (99). Built the foundation the Abreu era was launched from.</div><div class="pc-awards"><span class="badge badge-blue">Career Pass YDS Record</span><span class="badge badge-blue">Career TD Record</span></div></div>
+    <div class="hof-card"><div class="hof-tier">Hall of Fame</div><div class="hof-name">Ty York</div><div class="hof-pos-years">SS · 2030–2032</div><div class="hof-bio">Won the Bednarik, Nagurski, and Jim Thorpe in the same season. 342 career tackles. 10 interceptions. The defensive engine of the first CFP season.</div><div class="pc-awards"><span class="badge badge-gold">Bednarik · Nagurski · Jim Thorpe</span><span class="badge badge-blue">342 Career TAK</span></div></div>
+    <div class="hof-card"><div class="hof-tier">Hall of Fame</div><div class="hof-name">Joey Latimer</div><div class="hof-pos-years">LEDG · 2028–2031</div><div class="hof-bio">Won 4 national awards in a single season (2031). His 19.5 sacks that year remain the single-season program record. A generational pass rusher who announced ULM to the country.</div><div class="pc-awards"><span class="badge badge-gold">Bednarik · Nagurski · Lombardi · DE of Year</span><span class="badge badge-blue">19.5 SCK Record</span></div></div>
+    <div class="hof-card"><div class="hof-tier">Hall of Fame</div><div class="hof-name">Larry Rust</div><div class="hof-pos-years">TE · 2036–2037</div><div class="hof-bio">John Mackey Award winner, 2,191 career receiving yards, 24 touchdowns. Played through an injury in the National Championship Game and was named NCG Offensive Player of the Week.</div><div class="pc-awards"><span class="badge badge-champ">🏆 John Mackey Award</span><span class="badge badge-champ">National Champion</span></div></div>
+    <div class="hof-card"><div class="hof-tier">Hall of Fame</div><div class="hof-name">Kamryn Moats</div><div class="hof-pos-years">SS · 2025–2029</div><div class="hof-bio">The original cornerstone. Year 1 starter who became a 1st Team All-American. 259 career tackles. Later returned to Monroe as a graduate assistant. The first great player of the Obonga era.</div><div class="pc-awards"><span class="badge badge-blue">1st Team All-American 2029</span><span class="badge badge-gold">259 Career TAK</span></div></div>
+    <div class="hof-card"><div class="hof-tier">Hall of Fame</div><div class="hof-name">Nolan Schleuger</div><div class="hof-pos-years">LEDG · 2034–2037</div><div class="hof-bio">8 Big 12 Defensive Players of the Week. His bull rush in the final minute of the National Championship Game forced Dylan Cummins into the throw that Roland intercepted. The pressure that won the title.</div><div class="pc-awards"><span class="badge badge-champ">National Champion</span><span class="badge badge-blue">8× Big 12 DPOW</span></div></div>
+    <div class="hof-card"><div class="hof-tier">Hall of Fame</div><div class="hof-name">Luis Valenzuela</div><div class="hof-pos-years">WR · 2030–2033</div><div class="hof-bio">Holds the program records for WR receiving yards (3,809), receptions (243), and receiving TDs (39). The only 1,000-yard receiver in the Sun Belt in 2033.</div><div class="pc-awards"><span class="badge badge-blue">WR Rec YDS Record</span><span class="badge badge-blue">WR REC Record</span><span class="badge badge-blue">WR TD Record</span></div></div>
+    <div class="hof-card"><div class="hof-tier">Hall of Fame</div><div class="hof-name">Cameron Balogh</div><div class="hof-pos-years">LEDG · 2032–2035</div><div class="hof-bio">Holds the all-time ULM career sacks record (41.5). Set the record on his final play as a Warhawk — the last snap of the 2035 Alamo Bowl against Utah. An era-defining pass rusher.</div><div class="pc-awards"><span class="badge badge-blue">Career SCK Record (41.5)</span><span class="badge badge-gold">NFL Rd. 7</span></div></div>
+    <div class="hof-card"><div class="hof-tier">Hall of Fame</div><div class="hof-name">Isaiah Pryor</div><div class="hof-pos-years">HB · 2035–2037</div><div class="hof-bio">The postseason hero of the 2037 championship. 212 rushing yards and 3 touchdowns in the Peach Bowl to avenge the 2036 NCG loss to Georgia. His 84-yard halftime run broke their spirit.</div><div class="pc-awards"><span class="badge badge-champ">National Champion</span><span class="badge badge-gold">Peach Bowl Hero · 279 YDS</span></div></div>
+  </div>
+
+</div>
+
+<!-- ══════════════════════════════════════
+     RECRUITING PAGE
+══════════════════════════════════════ -->
+<div class="page" id="page-recruiting">
+
+  <div class="section-header">
+    <div class="section-title"><span>Recruiting</span></div>
+    <div class="section-line"></div>
+  </div>
+
+  <div class="note-box">Recruiting is the lifeblood of this dynasty. ULM's ability to identify and develop transfers and under-the-radar prospects has been the engine behind every championship.</div>
+
+  <div class="subsection-title">2038 Recruiting Class — #14 Nationally · #1 Big 12 · 25 Signees</div>
+
+  <div class="grid-3 mb-16">
+    <div class="stat-block"><div class="stat-num">#14</div><div class="stat-label">National Ranking</div></div>
+    <div class="stat-block"><div class="stat-num">#1</div><div class="stat-label">Big 12 Ranking</div></div>
+    <div class="stat-block"><div class="stat-num">25</div><div class="stat-label">Signees</div></div>
+  </div>
+
+  <div class="table-wrap mb-40">
+    <table class="data-table">
+      <thead><tr><th>Stars</th><th>Name</th><th>Pos</th><th>Nat'l Rank</th><th>Notes</th></tr></thead>
+      <tbody>
+        <tr><td><span class="stars star-5">★★★★★</span></td><td class="highlight">Kojo Eberle</td><td>SS</td><td class="gold">#10</td><td>Class anchor · Frisco, TX · Box Specialist · #10 recruit chose the champions</td></tr>
+        <tr><td><span class="stars star-4">★★★★</span></td><td class="highlight">Leon Levine</td><td>REDG</td><td>#67</td><td>Transfer JR · Houston, TX · Power Rusher · Schleuger replacement</td></tr>
+        <tr><td><span class="stars star-4">★★★★</span></td><td class="highlight">Reggie Egnew</td><td>REDG</td><td>#72</td><td>Transfer SO · Jacksonville, FL · Speed Rusher · Yates replacement</td></tr>
+        <tr><td><span class="stars star-4">★★★★</span></td><td class="highlight">Carmelo Johnson</td><td>WILL</td><td>#74</td><td>Franklin, TN · Signal Caller — inherits Bullitt legacy</td></tr>
+        <tr><td><span class="stars star-4">★★★★</span></td><td class="highlight">Bob Carrier</td><td>WILL</td><td>#82</td><td>South Bend, IN · Lurker — committed after Baylor win</td></tr>
+        <tr><td><span class="stars star-4">★★★★</span></td><td class="highlight">Byron Parris</td><td>HB</td><td>#86</td><td>Englewood, CO · Contact Seeker — depth behind Pryor/Monk</td></tr>
+        <tr><td><span class="stars star-4">★★★★</span></td><td class="highlight">Nick Golliday</td><td>CB</td><td>#127</td><td>Batesville, MS · Bump and Run — Roland/Uzomah replacement</td></tr>
+        <tr><td><span class="stars star-4">★★★★</span></td><td class="highlight">Jalen Session</td><td>FS</td><td>#166</td><td>N. Charleston, SC · Coverage Specialist — Smallwood successor</td></tr>
+        <tr><td><span class="stars star-4">★★★★</span></td><td class="highlight">Josh Nwaneri</td><td>CB</td><td>#201</td><td>Kiln, MS · Zone — committed after Cincinnati OT win</td></tr>
+        <tr><td><span class="stars star-4">★★★★</span></td><td class="highlight">Denzel Goodspeed</td><td>DT</td><td>#364</td><td>New Orleans, LA · Power Rusher — local product stays home</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="subsection-title">Transfer Portal — Key Acquisitions</div>
+  <div class="note-box">The transfer portal has been central to ULM's rise. Key transfers like James Laird (TCU), Barry Abreu (Ark. State), Taylor Van Buren (UTSA), Jeff Schaffer (Notre Dame), and Leati Bullitt (Clemson) were the difference-makers in championship seasons.</div>
+
+  <div class="table-wrap">
+    <table class="data-table">
+      <thead><tr><th>Player</th><th>From</th><th>Pos</th><th>Years at ULM</th><th>Impact</th></tr></thead>
+      <tbody>
+        <tr><td class="highlight">James Laird</td><td>TCU</td><td>HB</td><td>2033–2034</td><td class="gold">2× Heisman Trophy · Greatest RB in program history</td></tr>
+        <tr><td class="highlight">Barry Abreu</td><td>Arkansas State</td><td>HB</td><td>2030–2032</td><td class="gold">First Heisman Trophy in program history</td></tr>
+        <tr><td class="highlight">Taylor Van Buren</td><td>UTSA</td><td>QB</td><td>2028–2030</td><td>Career passing records · First elite QB</td></tr>
+        <tr><td class="highlight">Niles Mondeaux</td><td>SMU</td><td>RT</td><td>2032–2033</td><td class="gold">First 1st-Round NFL pick in program history</td></tr>
+        <tr><td class="highlight">Jeff Schaffer</td><td>Notre Dame</td><td>MIKE</td><td>2035–2037</td><td>9× Big 12 DPOW · NCG captain</td></tr>
+        <tr><td class="highlight">Leati Bullitt</td><td>Clemson</td><td>WILL</td><td>2037</td><td>102 TAK · NFL Rd. 2 · National Champion</td></tr>
+        <tr><td class="highlight">Tua Chiu</td><td>Ole Miss→Stanford→Cal</td><td>REDG</td><td>2035–2036</td><td>19.5 SCK in 2036 · Big 12 single-season record</td></tr>
+        <tr><td class="highlight">Jameson Yates</td><td>Florida State</td><td>REDG</td><td>2037</td><td>8.0 SCK · NFL Rd. 3 · National Champion</td></tr>
+        <tr><td class="highlight">Joaquin Gallon</td><td>TCU</td><td>C</td><td>2032–2034</td><td>0 career sacks allowed (32 GP)</td></tr>
+        <tr><td class="highlight">Joey Crabtree</td><td>Mississippi State</td><td>MIKE</td><td>2034–2038</td><td>261 career tackles (program record)</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+</div>
+
+<!-- ══════════════════════════════════════
+     COACHING STAFF
+══════════════════════════════════════ -->
+<div class="page" id="page-coaching">
+
+  <div class="section-header">
+    <div class="section-title">Coaching <span>Staff</span></div>
+    <div class="section-line"></div>
+  </div>
+
+  <div class="coach-header">
+    <div>
+      <div class="coach-title">Head Coach · UL Monroe Warhawks · 2025–Present</div>
+      <div class="coach-name">Barack Obonga</div>
+      <div class="coach-bio-text">Hired in 2025 on a 5-year deal, Obonga took ULM from 3-9 to national champions in 13 seasons. He declined four Power 4 head coaching offers (Texas A&M, Houston, Mississippi State, Nebraska) during the 2037 season alone. The greatest coach in program history.</div>
+    </div>
+    <div>
+      <div class="fact-card" style="min-width:240px;">
+        <div class="fact-card-title">Contract History</div>
+        <div class="contract-row"><span class="fact-key">2025</span><span class="fact-val">$275,000</span></div>
+        <div class="contract-row"><span class="fact-key">2030</span><span class="fact-val">$350,000</span></div>
+        <div class="contract-row"><span class="fact-key">2034</span><span class="fact-val">$625,000</span></div>
+        <div class="contract-row"><span class="fact-key">2036</span><span class="fact-val">$900,000</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Key Staff Moves -->
+  <div class="subsection-title">Key Staff History</div>
+  <div class="card mb-32">
+    <div class="fact-row"><span class="fact-key" style="width:60px;">2025</span><span style="color:var(--text);">Initial staff assembled — Ramsey (OC), Washington (DC), Thompson (STC), Tank Williams (QB Coach), Rodriguez (RB), Castellanos (WR), Patterson (OL), Henderson (LB), C. Rodriguez (DB)</span></div>
+    <div class="fact-row"><span class="fact-key" style="width:60px;">2027</span><span style="color:var(--text);">Jamal Washington hired as DC — installs 4-2-5 Multiple scheme</span></div>
+    <div class="fact-row"><span class="fact-key" style="width:60px;">2028</span><span style="color:var(--text);">Marcus Singleton hired as DL Coach — builds JUCO Pipeline from Mississippi</span></div>
+    <div class="fact-row"><span class="fact-key" style="width:60px;">2031</span><span style="color:var(--text);">Don Baumhower (former ULM QB '27) hired as Asst QB Coach</span></div>
+    <div class="fact-row"><span class="fact-key" style="width:60px;">2034</span><span style="color:var(--text);">Obonga declined Michigan State HC offer — stayed at ULM</span></div>
+    <div class="fact-row"><span class="fact-key" style="width:60px;">2035</span><span style="color:var(--text);">Tank Williams promoted to QB Coach / Asst OC — named OC-in-waiting (Ramsey successor)</span></div>
+    <div class="fact-row"><span class="fact-key" style="width:60px;">2036</span><span style="color:var(--text);">Obonga declined Texas A&M, Houston, Mississippi State, Nebraska — all four turned down</span></div>
+    <div class="fact-row"><span class="fact-key" style="width:60px;">2037</span><span style="color:var(--text);">Sean Ramsey departs for G5 HC job → Tank Williams elevated to full OC ($185K, 3 yrs)</span></div>
+    <div class="fact-row" style="border:none;"><span class="fact-key" style="width:60px;">2037</span><span style="color:var(--text);">Jamal Washington departs for G5 HC job → Scott Henderson promoted from within as DC</span></div>
+  </div>
+
+  <!-- 2037 Championship Staff -->
+  <div class="subsection-title">2037 National Championship Coaching Staff</div>
+  <div class="staff-member"><div><div class="sm-name">Barack Obonga</div><div class="sm-role">Head Coach</div></div><div class="sm-salary">$900,000</div></div>
+  <div class="staff-member"><div><div class="sm-name">Marcus "Tank" Williams</div><div class="sm-role">Offensive Coordinator</div></div><div class="sm-salary">$185,000</div></div>
+  <div class="staff-member"><div><div class="sm-name">Scott Henderson</div><div class="sm-role">Defensive Coordinator</div></div><div class="sm-salary">—</div></div>
+  <div class="staff-member"><div><div class="sm-name">Marcus Thompson</div><div class="sm-role">Special Teams Coordinator</div></div><div class="sm-salary">—</div></div>
+  <div class="staff-member"><div><div class="sm-name">Don Baumhower</div><div class="sm-role">QB Coach</div></div><div class="sm-salary">—</div></div>
+  <div class="staff-member"><div><div class="sm-name">Antonio "Coach T" Rodriguez</div><div class="sm-role">RB Coach</div></div><div class="sm-salary">$95,000</div></div>
+  <div class="staff-member"><div><div class="sm-name">Tony Castellanos</div><div class="sm-role">WR Coach</div></div><div class="sm-salary">$88,000</div></div>
+  <div class="staff-member"><div><div class="sm-name">Aaron Patterson</div><div class="sm-role">OL Coach</div></div><div class="sm-salary">—</div></div>
+  <div class="staff-member"><div><div class="sm-name">Marcus Singleton</div><div class="sm-role">DL Coach</div></div><div class="sm-salary">$102,000</div></div>
+  <div class="staff-member"><div><div class="sm-name">Kenneth Henderson</div><div class="sm-role">LB Coach</div></div><div class="sm-salary">—</div></div>
+  <div class="staff-member"><div><div class="sm-name">Chris Rodriguez</div><div class="sm-role">DB Coach</div></div><div class="sm-salary">$85,000</div></div>
+  <div class="staff-member"><div><div class="sm-name">DeAndre "Dre" Thomas</div><div class="sm-role">Nickel/Star Coach</div></div><div class="sm-salary">$88,000</div></div>
+
+</div>
+
+<!-- ══════════════════════════════════════
+     CONFERENCE HISTORY
+══════════════════════════════════════ -->
+<div class="page" id="page-conference">
+
+  <div class="section-header">
+    <div class="section-title">Conference <span>History</span></div>
+    <div class="section-line"></div>
+  </div>
+
+  <div class="grid-4 mb-32">
+    <div class="stat-block"><div class="stat-num">6</div><div class="stat-label">Total Championships</div></div>
+    <div class="stat-block"><div class="stat-num">2</div><div class="stat-label">Sun Belt Titles</div></div>
+    <div class="stat-block"><div class="stat-num">4</div><div class="stat-label">Big 12 Titles</div></div>
+    <div class="stat-block"><div class="stat-num">7</div><div class="stat-label">CCG Appearances (4-3)</div></div>
+  </div>
+
+  <!-- Sun Belt Era -->
+  <div class="conf-era">
+    <div class="conf-era-header">
+      <div class="conf-era-name">Sun Belt Conference</div>
+      <div class="conf-era-years">2025–2033 · 9 Seasons</div>
+      <div style="margin-left:auto;"><span class="badge badge-champ">2 Championships</span></div>
+    </div>
+    <div class="conf-era-body">
+      <div class="grid-3 mb-24">
+        <div class="stat-block"><div class="stat-num">2</div><div class="stat-label">SBC Championships</div></div>
+        <div class="stat-block"><div class="stat-num">2032</div><div class="stat-label">First CFP from SBC</div></div>
+        <div class="stat-block"><div class="stat-num">45-7</div><div class="stat-label">2032 CCG vs Marshall</div></div>
+      </div>
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead><tr><th>Season</th><th>Record</th><th>SBC Record</th><th>CCG Result</th><th>Notes</th></tr></thead>
+          <tbody>
+            <tr><td class="text-dim">2025</td><td>6-7</td><td>—</td><td>—</td><td>First season · Boca Raton Bowl</td></tr>
+            <tr><td class="text-dim">2026</td><td>3-9</td><td>—</td><td>—</td><td>Worst season under Obonga</td></tr>
+            <tr><td class="text-dim">2027</td><td>4-8</td><td>—</td><td>—</td><td>Wright Doak Walker</td></tr>
+            <tr><td class="text-dim">2028</td><td>5-7</td><td>—</td><td>—</td><td>Van Buren era begins</td></tr>
+            <tr><td class="text-dim">2029</td><td>7-6</td><td>—</td><td>—</td><td>Bowl eligible · Boca Raton</td></tr>
+            <tr><td class="text-dim">2030</td><td>8-5</td><td>—</td><td>—</td><td>First bowl WIN · Abreu era begins</td></tr>
+            <tr><td class="text-dim">2031</td><td class="w-record">12-2</td><td>—</td><td><span class="l-record">L 53-55 OD</span></td><td>First SBC West Title · First Top 25</td></tr>
+            <tr><td class="text-dim">2032</td><td class="w-record">11-3</td><td>—</td><td><span class="w-record">W 45-7 Marshall</span></td><td class="gold">🏆 SBC Champions · First CFP · Abreu Heisman</td></tr>
+            <tr><td class="text-dim">2033</td><td class="w-record">12-2</td><td>—</td><td><span class="w-record">W 35-21 Alabama</span></td><td class="gold">🏆 Back-to-Back SBC · Laird Heisman</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <!-- Big 12 Era -->
+  <div class="conf-era">
+    <div class="conf-era-header">
+      <div class="conf-era-name">Big 12 Conference</div>
+      <div class="conf-era-years">2034–Present · 5 Seasons</div>
+      <div style="margin-left:auto;"><span class="badge badge-champ">4 Championships · 1 National Title</span></div>
+    </div>
+    <div class="conf-era-body">
+      <div class="grid-3 mb-24">
+        <div class="stat-block"><div class="stat-num">4</div><div class="stat-label">Big 12 Championships</div></div>
+        <div class="stat-block"><div class="stat-num">4</div><div class="stat-label">CFP Appearances</div></div>
+        <div class="stat-block"><div class="stat-num">8-0</div><div class="stat-label">2036 Big 12 Regular Season</div></div>
+      </div>
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead><tr><th>Season</th><th>Record</th><th>CCG Result</th><th>CFP</th><th>Notes</th></tr></thead>
+          <tbody>
+            <tr><td class="text-dim">2034</td><td class="w-record">14-2</td><td><span class="w-record">W 28-21 Colorado</span></td><td>Final 4 (L Oregon)</td><td class="gold">🏆 First Big 12 Title · Laird Heisman ×2</td></tr>
+            <tr><td class="text-dim">2035</td><td class="w-record">11-3</td><td><span class="l-record">L 35-45 Colorado</span></td><td>—</td><td>Dzubnar Jet Award · Alamo Bowl W</td></tr>
+            <tr><td class="text-dim">2036</td><td class="w-record">15-2</td><td><span class="w-record">W 42-25 Ariz. State</span></td><td>Runners-Up (L Georgia)</td><td class="gold">🏆 Big 12 · Portilla Heisman · 8-0 conf.</td></tr>
+            <tr><td class="text-dim">2037</td><td class="w-record">14-2</td><td><span class="w-record">W 28-10 Texas</span></td><td>🏆 National Champions</td><td class="gold">🏆 NATIONAL CHAMPIONS · #12 seed</td></tr>
+            <tr><td class="text-dim">2038</td><td class="w-record">9-5</td><td><span class="l-record">L 21-31 Colorado</span></td><td>—</td><td>Big 12 East Champions</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<!-- ══════════════════════════════════════
+     NATIONAL CONTEXT
+══════════════════════════════════════ -->
+<div class="page" id="page-national">
+
+  <div class="section-header">
+    <div class="section-title">National <span>Context</span></div>
+    <div class="section-line"></div>
+  </div>
+
+  <div class="note-box">ULM's rise in the national landscape is unprecedented in the modern era. This page tracks the program's growing footprint on the national stage — rankings, CFP results, and how the dynasty fits into the broader college football world.</div>
+
+  <div class="grid-4 mb-32">
+    <div class="stat-block"><div class="stat-num">#1</div><div class="stat-label">Final Ranking 2037</div></div>
+    <div class="stat-block"><div class="stat-num">7-4</div><div class="stat-label">All-Time CFP Record</div></div>
+    <div class="stat-block"><div class="stat-num">4</div><div class="stat-label">Heismans Won</div></div>
+    <div class="stat-block"><div class="stat-num">2</div><div class="stat-label">NCG Appearances</div></div>
+  </div>
+
+  <div class="grid-2">
+    <div>
+      <div class="subsection-title">CFP Appearances & Results</div>
+      <div class="table-wrap mb-32">
+        <table class="data-table">
+          <thead><tr><th>Year</th><th>Seed</th><th>Run</th><th>Result</th></tr></thead>
+          <tbody>
+            <tr><td class="text-dim">2032</td><td>#16</td><td>R1 only</td><td><span class="l-record">L 28-35 vs #5 Michigan State</span></td></tr>
+            <tr><td class="text-dim">2034</td><td>#4</td><td>Semifinal</td><td>W vs Florida · <span class="l-record">L 21-31 vs Oregon</span></td></tr>
+            <tr><td class="text-dim">2036</td><td>#2</td><td>Runner-Up</td><td>W Colorado · Ohio St · Nebraska · <span class="l-record">L 21-48 vs Georgia</span></td></tr>
+            <tr><td class="text-dim">2037</td><td>#12</td><td class="gold">🏆 NATIONAL CHAMPIONS</td><td class="gold">W Texas · Penn St · Georgia · USC 17-15</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="subsection-title">Notable Regular Season Wins</div>
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead><tr><th>Year</th><th>Opponent</th><th>Rank</th><th>Score</th><th>Notes</th></tr></thead>
+          <tbody>
+            <tr><td class="text-dim">2031</td><td>TCU</td><td>Unranked</td><td class="w-record">W 28-21</td><td>Season opener · first statement win</td></tr>
+            <tr><td class="text-dim">2033</td><td>#15 Alabama</td><td>#23</td><td class="w-record">W 35-21</td><td>Sun Belt CCG · broke through</td></tr>
+            <tr><td class="text-dim">2034</td><td>#8 Texas A&M</td><td>Unranked</td><td class="w-record">W 49-20</td><td>Big 12 debut statement</td></tr>
+            <tr><td class="text-dim">2035</td><td>#20 Arizona State</td><td>#14</td><td class="w-record">W 41-28</td><td>On the road</td></tr>
+            <tr><td class="text-dim">2036</td><td>#14 Colorado</td><td>#12</td><td class="w-record">W 35-10</td><td>Revenge for 2035 CCG loss</td></tr>
+            <tr><td class="text-dim">2036</td><td>#4 Ohio State</td><td>#2</td><td class="w-record">W 52-24</td><td>CFP Sugar Bowl · dominant</td></tr>
+            <tr><td class="text-dim">2036</td><td>#1 Nebraska</td><td>#2</td><td class="w-record">W 31-23</td><td>CFP Semifinal · massive upset</td></tr>
+            <tr><td class="text-dim">2037</td><td>#4 Penn State</td><td>#12</td><td class="w-record">W 52-6</td><td>CFP Sugar Bowl · historic shutout</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div>
+      <div class="subsection-title">Dynasty Timeline</div>
+      <div class="natl-timeline">
+        <div class="natl-event">
+          <div class="natl-year">2025–2026</div>
+          <div class="natl-title">The Struggle</div>
+          <div class="natl-desc">6-7 first season (Boca Raton Bowl 3OT heartbreaker), then a 3-9 collapse. Obonga rebuilds everything. Both coordinators replaced.</div>
+        </div>
+        <div class="natl-event">
+          <div class="natl-year">2027</div>
+          <div class="natl-title">First National Recognition</div>
+          <div class="natl-desc">Jaydon Wright wins the Doak Walker Award — the first major national award in program history. Something is being built.</div>
+        </div>
+        <div class="natl-event">
+          <div class="natl-year">2030</div>
+          <div class="natl-title">First Bowl Win</div>
+          <div class="natl-desc">ULM wins the Boca Raton Bowl 52-50 over FIU in a thriller. First bowl win in program history. Jackson wins the Doak Walker. The corner has been turned.</div>
+        </div>
+        <div class="natl-event major">
+          <div class="natl-year">2032</div>
+          <div class="natl-title">The Arrival</div>
+          <div class="natl-desc">Sun Belt Champions. CFP for the first time in program history. Barry Abreu wins the Heisman Trophy. Ty York wins three national defensive awards. ULM is a real program.</div>
+        </div>
+        <div class="natl-event major">
+          <div class="natl-year">2033–2034</div>
+          <div class="natl-title">Back-to-Back Heismans</div>
+          <div class="natl-desc">James Laird wins consecutive Heisman Trophies. Back-to-back conference titles. ULM moves to the Big 12. Niles Mondeaux becomes the first 1st-round pick in program history.</div>
+        </div>
+        <div class="natl-event">
+          <div class="natl-year">2036</div>
+          <div class="natl-title">Runners-Up</div>
+          <div class="natl-desc">ULM goes 15-2, earns the #2 seed, reaches the National Championship Game for the first time. Portilla wins the Heisman. Georgia wins 48-21 in Las Vegas. Painful, but the target is set.</div>
+        </div>
+        <div class="natl-event major">
+          <div class="natl-year">2037</div>
+          <div class="natl-title">🏆 National Champions</div>
+          <div class="natl-desc">The #12 seed ULM Warhawks defeat Texas, Penn State, Georgia (revenge), and USC 17-15 on a walk-off field goal by Lawrence Crook with 7 seconds remaining. Monroe, Louisiana has a national champion.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<script>
+  function showPage(id) {
+    document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+    document.querySelectorAll('.nav-btn').forEach(b => b.classList.remove('active'));
+    document.getElementById('page-' + id).classList.add('active');
+    const btns = document.querySelectorAll('.nav-btn');
+    const map = {home:0,seasons:1,players:2,stats:3,awards:4,hof:5,recruiting:6,coaching:7,conference:8,national:9};
+    if (map[id] !== undefined) btns[map[id]].classList.add('active');
+    window.scrollTo(0, 0);
+  }
+
+  function filterPlayers(pos, btn) {
+    document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    document.querySelectorAll('.player-card').forEach(card => {
+      if (pos === 'all' || card.dataset.pos === pos) {
+        card.style.display = '';
+      } else {
+        card.style.display = 'none';
+      }
+    });
+  }
+
+  function showStatsPanel(id, btn) {
+    document.querySelectorAll('.stats-panel').forEach(p => p.classList.remove('active'));
+    document.querySelectorAll('.stats-tab').forEach(b => b.classList.remove('active'));
+    document.getElementById('panel-' + id).classList.add('active');
+    btn.classList.add('active');
+  }
+</script>
+</body>
+</html>
